@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:250181da-606f-4508-9ad3-4ad795943cc5",
+  "serialNumber": "urn:uuid:a715f983-6ff3-49fe-9a4e-96f02ad1bbb9",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-11T11:01:27Z",
+    "timestamp": "2026-12-11T11:35:03Z",
     "lifecycles": [
       {
         "phase": "operations"
@@ -60,7 +60,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/viewit-standard@1.9.1.0-ubuntu24.04?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/imago/viewit-standard@1.9.1.0-ubuntu24.04?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
