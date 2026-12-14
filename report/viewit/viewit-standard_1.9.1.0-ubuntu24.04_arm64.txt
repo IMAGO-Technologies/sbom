@@ -1,0 +1,107 @@
+NAME         INSTALLED                     FIXED IN                 TYPE  VULNERABILITY    SEVERITY    EPSS         RISK   
+python3.12   3.12.3-1ubuntu0.18            3.12.7-1ubuntu1.1        deb   CVE-2024-12254   [33mMedium[0m      [0m1.9% (80th)  0.9    
+libxml2      2.9.14+dfsg-1.3ubuntu3.10                              deb   CVE-2025-49796   [33mMedium[0m      [0m1.8% (79th)  0.9    
+python3.12   3.12.3-1ubuntu0.18            3.12.7-1ubuntu2          deb   CVE-2025-0938    [33mMedium[0m      [0m1.5% (76th)  0.8    
+python3.12   3.12.3-1ubuntu0.18            3.12.7-1ubuntu2.2        deb   CVE-2025-4138    [33mMedium[0m      [0m1.5% (75th)  0.8    
+python3.12   3.12.3-1ubuntu0.18            3.12.7-1ubuntu2.2        deb   CVE-2025-4517    [33mMedium[0m      [0m1.5% (75th)  0.8    
+libxml2      2.9.14+dfsg-1.3ubuntu3.10                              deb   CVE-2025-6021    [33mMedium[0m      [0m1.5% (75th)  0.7    
+libxml2      2.9.14+dfsg-1.3ubuntu3.10     2.12.7+dfsg-3ubuntu0.2   deb   CVE-2024-56171   [33mMedium[0m      [0m1.2% (69th)  0.6    
+libtasn1-6   4.19.0-3ubuntu0.24.04.2       4.19.0-3ubuntu0.24.10.1  deb   CVE-2024-12133   [33mMedium[0m      [0m1.1% (67th)  0.6    
+perl         5.38.2-3.2ubuntu0.7                                    deb   CVE-2026-148636  [33mMedium[0m      [0m1.1% (67th)  0.5    
+libxml2      2.9.14+dfsg-1.3ubuntu3.10     2.12.7+dfsg-3ubuntu0.2   deb   CVE-2025-27113   [33mMedium[0m      [0m1.1% (66th)  0.5    
+python3.12   3.12.3-1ubuntu0.18            3.12.7-1ubuntu2.2        deb   CVE-2025-4330    [33mMedium[0m      [0m1.0% (64th)  0.5    
+libxml2      2.9.14+dfsg-1.3ubuntu3.10                              deb   CVE-2025-49794   [33mMedium[0m      [0m0.9% (62nd)  0.5    
+python3.12   3.12.3-1ubuntu0.18            (won't fix)              deb   CVE-2025-12781   [33mMedium[0m      [0m0.9% (60th)  0.4    
+python3.12   3.12.3-1ubuntu0.18            3.12.7-1ubuntu2.2        deb   CVE-2024-12718   [33mMedium[0m      [0m0.8% (59th)  0.4    
+patch        2.7.6-7ubuntu0.24.04.1        (won't fix)              deb   CVE-2018-6952    [90mNegligible[0m  [0m8.3% (95th)  0.4    
+patch        2.7.6-7ubuntu0.24.04.1                                 deb   CVE-2018-6952    [90mNegligible[0m  [0m8.3% (95th)  0.4    
+binutils     2.42-4ubuntu2.11              2.43.1-4ubuntu1.2        deb   CVE-2025-1178    [33mMedium[0m      [0m0.8% (58th)  0.4    
+python3.12   3.12.3-1ubuntu0.18                                     deb   CVE-2026-17084   [33mMedium[0m      [0m0.8% (57th)  0.4    
+binutils     2.42-4ubuntu2.11              2.43.1-4ubuntu1.1        deb   CVE-2025-0840    [33mMedium[0m      [0m0.8% (57th)  0.4    
+binutils     2.42-4ubuntu2.11                                       deb   CVE-2025-1180    [33mMedium[0m      [0m0.7% (56th)  0.4    
+binutils     2.42-4ubuntu2.11              2.43.1-4ubuntu1.2        deb   CVE-2025-1181    [33mMedium[0m      [0m0.7% (55th)  0.4    
+binutils     2.42-4ubuntu2.11                                       deb   CVE-2025-1147    [33mMedium[0m      [0m0.7% (55th)  0.4    
+libgcrypt20  1.10.3-2ubuntu0.2                                      deb   CVE-2024-2236    [32mLow[0m         [0m1.1% (68th)  0.3    
+binutils     2.42-4ubuntu2.11                                       deb   CVE-2025-1148    [33mMedium[0m      [0m0.7% (54th)  0.3    
+xz-utils     5.6.1+really5.4.5-1ubuntu0.4  5.6.2-2ubuntu0.2         deb   CVE-2025-31115   [33mMedium[0m      [0m0.7% (53rd)  0.3    
+binutils     2.42-4ubuntu2.11              2.43.1-4ubuntu1.2        deb   CVE-2025-1176    [33mMedium[0m      [0m0.7% (53rd)  0.3    
+python3.12   3.12.3-1ubuntu0.18            3.12.7-1ubuntu1          deb   CVE-2024-9287    [33mMedium[0m      [0m0.7% (52nd)  0.3    
+python3.12   3.12.3-1ubuntu0.18                                     deb   CVE-2025-6069    [33mMedium[0m      [0m0.6% (51st)  0.3    
+python3.12   3.12.3-1ubuntu0.18            3.12.7-1ubuntu2.2        deb   CVE-2025-4435    [33mMedium[0m      [0m0.6% (51st)  0.3    
+gcc-13       13.3.0-6ubuntu2~24.04.1                                deb   CVE-2026-114691  [33mMedium[0m      [0m0.6% (51st)  0.3    
+binutils     2.42-4ubuntu2.11              (won't fix)              deb   CVE-2025-1149    [33mMedium[0m      [0m0.6% (51st)  0.3    
+binutils     2.42-4ubuntu2.11                                       deb   CVE-2025-1149    [33mMedium[0m      [0m0.6% (51st)  0.3    
+python3.12   3.12.3-1ubuntu0.18                                     deb   CVE-2026-87910   [33mMedium[0m      [0m0.6% (50th)  0.3    
+libxml2      2.9.14+dfsg-1.3ubuntu3.10     2.12.7+dfsg-3ubuntu0.3   deb   CVE-2025-32415   [33mMedium[0m      [0m0.6% (50th)  0.3    
+python3.12   3.12.3-1ubuntu0.18                                     deb   CVE-2026-15310   [33mMedium[0m      [0m0.6% (50th)  0.3    
+binutils     2.42-4ubuntu2.11              2.43.1-4ubuntu1.2        deb   CVE-2025-1182    [33mMedium[0m      [0m0.6% (50th)  0.3    
+gcc-13       13.3.0-6ubuntu2~24.04.1                                deb   CVE-2026-115456  [33mMedium[0m      [0m0.5% (47th)  0.3    
+gcc-13       13.3.0-6ubuntu2~24.04.1                                deb   CVE-2026-115455  [33mMedium[0m      [0m0.5% (46th)  0.3    
+binutils     2.42-4ubuntu2.11              2.43.1-4ubuntu1.2        deb   CVE-2025-1153    [32mLow[0m         [0m0.9% (60th)  0.3    
+perl         5.38.2-3.2ubuntu0.7                                    deb   CVE-2026-40558   [33mMedium[0m      [0m0.5% (45th)  0.3    
+perl         5.38.2-3.2ubuntu0.7                                    deb   CVE-2025-40909   [33mMedium[0m      [0m0.5% (44th)  0.2    
+python3.12   3.12.3-1ubuntu0.18                                     deb   CVE-2026-15806   [33mMedium[0m      [0m0.5% (43rd)  0.2    
+python3.12   3.12.3-1ubuntu0.18                                     deb   CVE-2026-19672   [33mMedium[0m      [0m0.5% (42nd)  0.2    
+perl         5.38.2-3.2ubuntu0.7           5.38.2-5ubuntu0.1        deb   CVE-2024-56406   [33mMedium[0m      [0m0.4% (39th)  0.2    
+python3.12   3.12.3-1ubuntu0.18            (won't fix)              deb   CVE-2025-15366   [33mMedium[0m      [0m0.4% (39th)  0.2    
+gcc-13       13.3.0-6ubuntu2~24.04.1                                deb   CVE-2026-102010  [33mMedium[0m      [0m0.4% (39th)  0.2    
+binutils     2.42-4ubuntu2.11                                       deb   CVE-2025-1152    [32mLow[0m         [0m0.7% (53rd)  0.2    
+binutils     2.42-4ubuntu2.11                                       deb   CVE-2025-1150    [32mLow[0m         [0m0.7% (52nd)  0.2    
+binutils     2.42-4ubuntu2.11                                       deb   CVE-2025-1151    [32mLow[0m         [0m0.7% (52nd)  0.2    
+libxml2      2.9.14+dfsg-1.3ubuntu3.10                              deb   CVE-2026-137068  [33mMedium[0m      [0m0.4% (35th)  0.2    
+python3.12   3.12.3-1ubuntu0.18                                     deb   CVE-2026-103995  [33mMedium[0m      [0m0.4% (35th)  0.2    
+libxml2      2.9.14+dfsg-1.3ubuntu3.10     2.12.7+dfsg-3ubuntu0.2   deb   CVE-2025-24928   [33mMedium[0m      [0m0.4% (34th)  0.2    
+libxml2      2.9.14+dfsg-1.3ubuntu3.10     2.12.7+dfsg-3ubuntu0.3   deb   CVE-2025-32414   [33mMedium[0m      [0m0.4% (34th)  0.2    
+python3.12   3.12.3-1ubuntu0.18            (won't fix)              deb   CVE-2025-15367   [33mMedium[0m      [0m0.4% (33rd)  0.2    
+python3.12   3.12.3-1ubuntu0.18                                     deb   CVE-2026-16052   [33mMedium[0m      [0m0.4% (33rd)  0.2    
+python3.12   3.12.3-1ubuntu0.18                                     deb   CVE-2026-12345   [33mMedium[0m      [0m0.4% (31st)  0.2    
+python3.12   3.12.3-1ubuntu0.18                                     deb   CVE-2026-6879    [33mMedium[0m      [0m0.4% (31st)  0.2    
+libxml2      2.9.14+dfsg-1.3ubuntu3.10                              deb   CVE-2025-6170    [33mMedium[0m      [0m0.3% (28th)  0.2    
+dpkg         1.22.6ubuntu6.6                                        deb   CVE-2025-6297    [32mLow[0m         [0m0.5% (45th)  0.2    
+python3.12   3.12.3-1ubuntu0.18                                     deb   CVE-2026-124249  [33mMedium[0m      [0m0.3% (24th)  0.2    
+binutils     2.42-4ubuntu2.11                                       deb   CVE-2025-5244    [33mMedium[0m      [0m0.3% (23rd)  0.1    
+binutils     2.42-4ubuntu2.11                                       deb   CVE-2025-5245    [33mMedium[0m      [0m0.3% (23rd)  0.1    
+python3.12   3.12.3-1ubuntu0.18                                     deb   CVE-2026-19552   [33mMedium[0m      [0m0.3% (22nd)  0.1    
+binutils     2.42-4ubuntu2.11                                       deb   CVE-2025-3198    [33mMedium[0m      [0m0.3% (22nd)  0.1    
+gcc-13       13.3.0-6ubuntu2~24.04.1                                deb   CVE-2026-125709  [33mMedium[0m      [0m0.3% (21st)  0.1    
+libxml2      2.9.14+dfsg-1.3ubuntu3.10                              deb   CVE-2026-137074  [33mMedium[0m      [0m0.3% (20th)  0.1    
+libxml2      2.9.14+dfsg-1.3ubuntu3.10                              deb   CVE-2026-137073  [33mMedium[0m      [0m0.3% (19th)  0.1    
+libxml2      2.9.14+dfsg-1.3ubuntu3.10                              deb   CVE-2026-137072  [33mMedium[0m      [0m0.3% (19th)  0.1    
+libxml2      2.9.14+dfsg-1.3ubuntu3.10                              deb   CVE-2026-137075  [33mMedium[0m      [0m0.3% (18th)  0.1    
+python3.12   3.12.3-1ubuntu0.18                                     deb   CVE-2026-116566  [33mMedium[0m      [0m0.3% (18th)  0.1    
+binutils     2.42-4ubuntu2.11              2.43.1-4ubuntu1.1        deb   CVE-2024-57360   [33mMedium[0m      [0m0.3% (17th)  0.1    
+python3.12   3.12.3-1ubuntu0.18                                     deb   CVE-2026-114583  [33mMedium[0m      [0m0.3% (17th)  0.1    
+dpkg         1.22.6ubuntu6.6                                        deb   CVE-2026-91094   [33mMedium[0m      [0m0.2% (17th)  0.1    
+binutils     2.42-4ubuntu2.11                                       deb   CVE-2026-140038  [33mMedium[0m      [0m0.2% (15th)  0.1    
+python3.12   3.12.3-1ubuntu0.18            3.12.7-1ubuntu2.1        deb   CVE-2025-4516    [33mMedium[0m      [0m0.2% (14th)  0.1    
+python3.12   3.12.3-1ubuntu0.18                                     deb   CVE-2026-57175   [33mMedium[0m      [0m0.2% (14th)  0.1    
+libxml2      2.9.14+dfsg-1.3ubuntu3.10                              deb   CVE-2026-137082  [33mMedium[0m      [0m0.2% (12th)  0.1    
+binutils     2.42-4ubuntu2.11                                       deb   CVE-2026-90801   [33mMedium[0m      [0m0.2% (11th)  0.1    
+python3.12   3.12.3-1ubuntu0.18            (won't fix)              deb   CVE-2026-3446    [33mMedium[0m      [0m0.2% (10th)  0.1    
+python3.12   3.12.3-1ubuntu0.18                                     deb   CVE-2026-115559  [33mMedium[0m      [0m0.2% (10th)  0.1    
+libxml2      2.9.14+dfsg-1.3ubuntu3.10                              deb   CVE-2026-137069  [33mMedium[0m      [0m0.2% (10th)  0.1    
+patch        2.7.6-7ubuntu0.24.04.1                                 deb   CVE-2026-115207  [33mMedium[0m      [0m0.2% (9th)   < 0.1  
+gcc-13       13.3.0-6ubuntu2~24.04.1                                deb   CVE-2026-114690  [33mMedium[0m      [0m0.2% (9th)   < 0.1  
+libxml2      2.9.14+dfsg-1.3ubuntu3.10                              deb   CVE-2026-137067  [33mMedium[0m      [0m0.2% (9th)   < 0.1  
+binutils     2.42-4ubuntu2.11                                       deb   CVE-2026-90804   [33mMedium[0m      [0m0.2% (8th)   < 0.1  
+tar          1.35+dfsg-3ubuntu0.4          1.35+dfsg-3ubuntu0.5     deb   CVE-2026-18508   [33mMedium[0m      [0m0.2% (7th)   < 0.1  
+libcap2      1:2.66-5ubuntu2.4             1:2.66-5ubuntu3.1        deb   CVE-2025-1390    [33mMedium[0m      [0m0.2% (7th)   < 0.1  
+binutils     2.42-4ubuntu2.11                                       deb   CVE-2026-91780   [33mMedium[0m      [0m0.2% (6th)   < 0.1  
+binutils     2.42-4ubuntu2.11                                       deb   CVE-2026-90802   [33mMedium[0m      [0m0.2% (6th)   < 0.1  
+binutils     2.42-4ubuntu2.11                                       deb   CVE-2026-90829   [33mMedium[0m      [0m0.2% (5th)   < 0.1  
+python3.12   3.12.3-1ubuntu0.18                                     deb   CVE-2026-115791  [33mMedium[0m      [0m0.2% (5th)   < 0.1  
+python3.12   3.12.3-1ubuntu0.18                                     deb   CVE-2026-57179   [33mMedium[0m      [0m0.2% (5th)   < 0.1  
+binutils     2.42-4ubuntu2.11                                       deb   CVE-2026-6845    [33mMedium[0m      [0m0.2% (4th)   < 0.1  
+binutils     2.42-4ubuntu2.11                                       deb   CVE-2026-6844    [33mMedium[0m      [0m0.1% (4th)   < 0.1  
+python3.12   3.12.3-1ubuntu0.18                                     deb   CVE-2026-118447  [33mMedium[0m      [0m0.1% (3rd)   < 0.1  
+python3.12   3.12.3-1ubuntu0.18                                     deb   CVE-2026-118444  [33mMedium[0m      [0m0.1% (3rd)   < 0.1  
+python3.12   3.12.3-1ubuntu0.18                                     deb   CVE-2026-118448  [33mMedium[0m      [0m0.1% (3rd)   < 0.1  
+python3.12   3.12.3-1ubuntu0.18                                     deb   CVE-2026-0864    [33mMedium[0m      [0m0.1% (2nd)   < 0.1  
+python3.12   3.12.3-1ubuntu0.18                                     deb   CVE-2026-18503   [33mMedium[0m      [0m0.1% (2nd)   < 0.1  
+binutils     2.42-4ubuntu2.11                                       deb   CVE-2026-90831   [33mMedium[0m      [0m0.1% (1st)   < 0.1  
+binutils     2.42-4ubuntu2.11                                       deb   CVE-2026-91779   [33mMedium[0m      [0m0.1% (1st)   < 0.1  
+binutils     2.42-4ubuntu2.11                                       deb   CVE-2026-90830   [33mMedium[0m      [0m0.1% (1st)   < 0.1  
+python3.12   3.12.3-1ubuntu0.18                                     deb   CVE-2026-57177   [33mMedium[0m      [0m0.1% (1st)   < 0.1  
+tar          1.35+dfsg-3ubuntu0.4          1.35+dfsg-3ubuntu0.5     deb   CVE-2026-18477   [33mMedium[0m      [0m0.1% (1st)   < 0.1  
+patch        2.7.6-7ubuntu0.24.04.1                                 deb   CVE-2021-45261   [90mNegligible[0m  [0m0.8% (56th)  < 0.1  
+libxml2      2.9.14+dfsg-1.3ubuntu3.10     (won't fix)              deb   CVE-2026-11979   [90mNegligible[0m  [0m0.1% (4th)   < 0.1  
