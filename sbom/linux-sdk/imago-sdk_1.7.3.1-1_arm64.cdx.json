@@ -1,0 +1,249 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.7",
+  "serialNumber": "urn:uuid:50541ad3-8024-4ed4-954a-cb53569a16e0",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-15T15:29:53.581100+00:00",
+    "manufacturer": {
+      "contact": [
+        {
+          "email": "info@imago-technologies.com"
+        }
+      ]
+    },
+    "supplier": {
+      "name": "IMAGO Technologies GmbH",
+      "url": [
+        "https://imago-technologies.com"
+      ],
+      "contact": [
+        {
+          "email": "info@imago-technologies.com"
+        }
+      ]
+    },
+    "component": {
+      "type": "library",
+      "bom-ref": "CDXRef-DOCUMENT",
+      "manufacturer": {
+        "contact": [
+          {
+            "email": "info@imago-technologies.com"
+          }
+        ]
+      },
+      "group": "imago",
+      "name": "imago-sdk",
+      "version": "1.7.3.1-1",
+      "description": "Linux SDK for the IMAGO VisionBox, VisionCam and VisionSensor",
+      "purl": "pkg:deb/imago/imago-sdk@1.7.3.1-1?arch=arm64",
+      "licenses": [
+        {
+          "expression": "BSD-2-Clause AND GPL-2.0-only",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "imago-sdk_1.7.3.1-1_arm64.deb"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "non-executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "structured"
+        }
+      ],
+      "externalReferences": [
+        {
+          "url": "imago-sdk_1.7.3.1-1_arm64.deb",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "607afe3c12da0c2a248fe8c7abe3d23a6ea927536b8624ccb8a3178764dbe890c11d0e51793f69513e6f0c55f0c293c4a3599cbf3f4a3254c0192d0cc4dfa8de"
+            }
+          ]
+        }
+      ],
+      "components": [
+        {
+          "type": "library",
+          "bom-ref": "bin-libAGEXHAL.so.1.7.3.0-6720c1",
+          "name": "libAGEXHAL.so.1.7.3.0",
+          "version": "1.7.3.1-1",
+          "licenses": [
+            {
+              "expression": "BSD-2-Clause",
+              "acknowledgement": "declared"
+            }
+          ],
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "5434f2653508c3da71e0000ba48f99b1a62767f344341db8a4a1c57750b5e0acc7beed2901403e749a067cb470e94c8ce98922cdd01bd98105a2bed55866b056"
+            }
+          ]
+        },
+        {
+          "type": "library",
+          "bom-ref": "bin-libFGCamera.so.1.2.7.0-48c951",
+          "name": "libFGCamera.so.1.2.7.0",
+          "version": "1.7.3.1-1",
+          "licenses": [
+            {
+              "expression": "BSD-2-Clause",
+              "acknowledgement": "declared"
+            }
+          ],
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "d2d867a5ee4798ee094cb20c6a069486773ed0045dab7cf854ed4cee0180f5b6088c9570a519b8756b78a03732c277ca4ff3c24713aa935d4c4e9b048f8b4c0b"
+            }
+          ]
+        },
+        {
+          "type": "library",
+          "bom-ref": "bin-libVIBInterface.so.1.7.3.0-fa060d",
+          "name": "libVIBInterface.so.1.7.3.0",
+          "version": "1.7.3.1-1",
+          "licenses": [
+            {
+              "expression": "BSD-2-Clause",
+              "acknowledgement": "declared"
+            }
+          ],
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "e30b50f3ec987845f6031cccb922309553c24481d1f5cdbaaf51b72639d6000fbd3cf7df822d78035d81d771de0cafad4e28adaa67d8a8e02f13d6846b23a5d1"
+            }
+          ]
+        },
+        {
+          "type": "device-driver",
+          "bom-ref": "dkms-agexpcidrv-1",
+          "name": "agexpcidrv",
+          "version": "1.1.14.1",
+          "licenses": [
+            {
+              "expression": "GPL-2.0",
+              "acknowledgement": "declared"
+            }
+          ]
+        },
+        {
+          "type": "device-driver",
+          "bom-ref": "dkms-vsmipi-2",
+          "name": "vsmipi",
+          "version": "1.0.1.0",
+          "licenses": [
+            {
+              "expression": "GPL-2.0",
+              "acknowledgement": "declared"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "dep-libstdc++-6-dev",
+      "name": "libstdc++-6-dev",
+      "version": "unspecified",
+      "purl": "pkg:deb/debian/libstdc%2B%2B-6-dev?arch=arm64",
+      "scope": "required",
+      "isExternal": true
+    },
+    {
+      "type": "library",
+      "bom-ref": "dep-libc6",
+      "name": "libc6",
+      "version": "unspecified",
+      "purl": "pkg:deb/debian/libc6?arch=arm64",
+      "scope": "required",
+      "isExternal": true
+    },
+    {
+      "type": "library",
+      "bom-ref": "dep-dkms",
+      "name": "dkms",
+      "version": "unspecified",
+      "purl": "pkg:deb/debian/dkms?arch=arm64",
+      "scope": "required",
+      "isExternal": true
+    },
+    {
+      "type": "library",
+      "bom-ref": "dep-build-essential",
+      "name": "build-essential",
+      "version": "unspecified",
+      "purl": "pkg:deb/debian/build-essential?arch=arm64",
+      "scope": "required",
+      "isExternal": true
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "CDXRef-DOCUMENT",
+      "dependsOn": [
+        "bin-libAGEXHAL.so.1.7.3.0-6720c1",
+        "bin-libFGCamera.so.1.2.7.0-48c951",
+        "bin-libVIBInterface.so.1.7.3.0-fa060d",
+        "dkms-agexpcidrv-1",
+        "dkms-vsmipi-2",
+        "dep-libstdc++-6-dev",
+        "dep-libc6",
+        "dep-dkms",
+        "dep-build-essential"
+      ]
+    },
+    {
+      "ref": "bin-libAGEXHAL.so.1.7.3.0-6720c1",
+      "dependsOn": []
+    },
+    {
+      "ref": "bin-libFGCamera.so.1.2.7.0-48c951",
+      "dependsOn": []
+    },
+    {
+      "ref": "bin-libVIBInterface.so.1.7.3.0-fa060d",
+      "dependsOn": []
+    },
+    {
+      "ref": "dkms-agexpcidrv-1",
+      "dependsOn": []
+    },
+    {
+      "ref": "dkms-vsmipi-2",
+      "dependsOn": []
+    },
+    {
+      "ref": "dep-libstdc++-6-dev",
+      "dependsOn": []
+    },
+    {
+      "ref": "dep-libc6",
+      "dependsOn": []
+    },
+    {
+      "ref": "dep-dkms",
+      "dependsOn": []
+    },
+    {
+      "ref": "dep-build-essential",
+      "dependsOn": []
+    }
+  ]
+}

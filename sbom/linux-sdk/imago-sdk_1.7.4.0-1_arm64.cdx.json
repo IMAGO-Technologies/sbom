@@ -1,0 +1,291 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.7",
+  "serialNumber": "urn:uuid:4fa9ef81-78af-49f7-a800-c76fceae4433",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-15T15:29:56.838364+00:00",
+    "manufacturer": {
+      "contact": [
+        {
+          "email": "info@imago-technologies.com"
+        }
+      ]
+    },
+    "supplier": {
+      "name": "IMAGO Technologies GmbH",
+      "url": [
+        "https://imago-technologies.com"
+      ],
+      "contact": [
+        {
+          "email": "info@imago-technologies.com"
+        }
+      ]
+    },
+    "component": {
+      "type": "library",
+      "bom-ref": "CDXRef-DOCUMENT",
+      "manufacturer": {
+        "contact": [
+          {
+            "email": "info@imago-technologies.com"
+          }
+        ]
+      },
+      "group": "imago",
+      "name": "imago-sdk",
+      "version": "1.7.4.0-1",
+      "description": "Linux SDK for the IMAGO VisionBox, VisionCam and VisionSensor",
+      "purl": "pkg:deb/imago/imago-sdk@1.7.4.0-1?arch=arm64",
+      "licenses": [
+        {
+          "expression": "BSD-2-Clause AND GPL-2.0-only",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "imago-sdk_1.7.4.0-1_arm64.deb"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "non-executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "structured"
+        }
+      ],
+      "externalReferences": [
+        {
+          "url": "imago-sdk_1.7.4.0-1_arm64.deb",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "38a31eb3e2a83e6dafc4d73c6fef8fade1d6cadef4c97b41129b3f92de021d3c2c0dfb95b853333fc8f5aa06d26e5cfda154894b6d920ba086e8d99d1a51c0a5"
+            }
+          ]
+        }
+      ],
+      "components": [
+        {
+          "type": "library",
+          "bom-ref": "bin-libAGEXHAL.so.1.7.4.0-2cba2b",
+          "name": "libAGEXHAL.so.1.7.4.0",
+          "version": "1.7.4.0-1",
+          "licenses": [
+            {
+              "expression": "BSD-2-Clause",
+              "acknowledgement": "declared"
+            }
+          ],
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "fa400e8a9b2834ea949c18035bc82c52f8f64a02a49e76439705a3f5f2a73ae4cc4df696b646c0c7d7e4566e39870b6228633645a3069906b3affda8b7e2f9c0"
+            }
+          ]
+        },
+        {
+          "type": "library",
+          "bom-ref": "bin-libFGCamera.so.1.2.8.0-51ad85",
+          "name": "libFGCamera.so.1.2.8.0",
+          "version": "1.7.4.0-1",
+          "licenses": [
+            {
+              "expression": "BSD-2-Clause",
+              "acknowledgement": "declared"
+            }
+          ],
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "561cabf1266282ff78813d4e4dafc4ca8e74ac3601b06c4cd786b37c5929996ac2d6a387471bdfad88b3a268bd8907dd47047426caba09b8ebb596b9e44b831c"
+            }
+          ]
+        },
+        {
+          "type": "library",
+          "bom-ref": "bin-libVIBInterface.so.1.7.4.0-859a0d",
+          "name": "libVIBInterface.so.1.7.4.0",
+          "version": "1.7.4.0-1",
+          "licenses": [
+            {
+              "expression": "BSD-2-Clause",
+              "acknowledgement": "declared"
+            }
+          ],
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "d40cec2ff1eaecd647cbf78d995404d1b05b4d017656b0c0050ff777be838772593a29c0cfa4bfe6fa5cb4fb839f7d287bd865c07c23c4081bc84658e9dbaa05"
+            }
+          ]
+        },
+        {
+          "type": "device-driver",
+          "bom-ref": "dkms-vsmipi-1",
+          "name": "vsmipi",
+          "version": "1.0.2.0",
+          "licenses": [
+            {
+              "expression": "GPL-2.0",
+              "acknowledgement": "declared"
+            }
+          ]
+        },
+        {
+          "type": "device-driver",
+          "bom-ref": "dkms-agexpcidrv-2",
+          "name": "agexpcidrv",
+          "version": "1.1.15.0",
+          "licenses": [
+            {
+              "expression": "GPL-2.0",
+              "acknowledgement": "declared"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "dep-libstdc++-6-dev",
+      "name": "libstdc++-6-dev",
+      "version": "unspecified",
+      "purl": "pkg:deb/debian/libstdc%2B%2B-6-dev?arch=arm64",
+      "scope": "required",
+      "isExternal": true
+    },
+    {
+      "type": "library",
+      "bom-ref": "dep-libc6",
+      "name": "libc6",
+      "version": ">= 2.24",
+      "purl": "pkg:deb/debian/libc6@2.24?arch=arm64",
+      "scope": "required",
+      "isExternal": true
+    },
+    {
+      "type": "library",
+      "bom-ref": "dep-make",
+      "name": "make",
+      "version": "unspecified",
+      "purl": "pkg:deb/debian/make?arch=arm64",
+      "scope": "required",
+      "isExternal": true
+    },
+    {
+      "type": "library",
+      "bom-ref": "dep-gcc",
+      "name": "gcc",
+      "version": "unspecified",
+      "purl": "pkg:deb/debian/gcc?arch=arm64",
+      "scope": "required",
+      "isExternal": true
+    },
+    {
+      "type": "library",
+      "bom-ref": "dep-g++",
+      "name": "g++",
+      "version": "unspecified",
+      "purl": "pkg:deb/debian/g%2B%2B?arch=arm64",
+      "scope": "required",
+      "isExternal": true
+    },
+    {
+      "type": "library",
+      "bom-ref": "dep-binutils",
+      "name": "binutils",
+      "version": "unspecified",
+      "purl": "pkg:deb/debian/binutils?arch=arm64",
+      "scope": "required",
+      "isExternal": true
+    },
+    {
+      "type": "library",
+      "bom-ref": "dep-dkms",
+      "name": "dkms",
+      "version": "unspecified",
+      "purl": "pkg:deb/debian/dkms?arch=arm64",
+      "scope": "required",
+      "isExternal": true
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "CDXRef-DOCUMENT",
+      "dependsOn": [
+        "bin-libAGEXHAL.so.1.7.4.0-2cba2b",
+        "bin-libFGCamera.so.1.2.8.0-51ad85",
+        "bin-libVIBInterface.so.1.7.4.0-859a0d",
+        "dkms-vsmipi-1",
+        "dkms-agexpcidrv-2",
+        "dep-libstdc++-6-dev",
+        "dep-libc6",
+        "dep-make",
+        "dep-gcc",
+        "dep-g++",
+        "dep-binutils",
+        "dep-dkms"
+      ]
+    },
+    {
+      "ref": "bin-libAGEXHAL.so.1.7.4.0-2cba2b",
+      "dependsOn": []
+    },
+    {
+      "ref": "bin-libFGCamera.so.1.2.8.0-51ad85",
+      "dependsOn": []
+    },
+    {
+      "ref": "bin-libVIBInterface.so.1.7.4.0-859a0d",
+      "dependsOn": []
+    },
+    {
+      "ref": "dkms-vsmipi-1",
+      "dependsOn": []
+    },
+    {
+      "ref": "dkms-agexpcidrv-2",
+      "dependsOn": []
+    },
+    {
+      "ref": "dep-libstdc++-6-dev",
+      "dependsOn": []
+    },
+    {
+      "ref": "dep-libc6",
+      "dependsOn": []
+    },
+    {
+      "ref": "dep-make",
+      "dependsOn": []
+    },
+    {
+      "ref": "dep-gcc",
+      "dependsOn": []
+    },
+    {
+      "ref": "dep-g++",
+      "dependsOn": []
+    },
+    {
+      "ref": "dep-binutils",
+      "dependsOn": []
+    },
+    {
+      "ref": "dep-dkms",
+      "dependsOn": []
+    }
+  ]
+}
