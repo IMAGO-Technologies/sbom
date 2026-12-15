@@ -1,0 +1,232 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.7",
+  "serialNumber": "urn:uuid:d3f36682-b534-4ddb-a29e-873e43247e68",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-15T15:29:41.381319+00:00",
+    "manufacturer": {
+      "contact": [
+        {
+          "email": "info@imago-technologies.com"
+        }
+      ]
+    },
+    "supplier": {
+      "name": "IMAGO Technologies GmbH",
+      "url": [
+        "https://imago-technologies.com"
+      ],
+      "contact": [
+        {
+          "email": "info@imago-technologies.com"
+        }
+      ]
+    },
+    "component": {
+      "type": "library",
+      "bom-ref": "CDXRef-DOCUMENT",
+      "manufacturer": {
+        "contact": [
+          {
+            "email": "info@imago-technologies.com"
+          }
+        ]
+      },
+      "group": "imago",
+      "name": "imago-sdk",
+      "version": "1.6.8.3-1",
+      "description": "Linux SDK for the IMAGO VisionBox, VisionCam and VisionSensor",
+      "purl": "pkg:deb/imago/imago-sdk@1.6.8.3-1?arch=arm64",
+      "licenses": [
+        {
+          "expression": "BSD-2-Clause AND GPL-2.0-only",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "imago-sdk_1.6.8.3-1_arm64.deb"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "non-executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "structured"
+        }
+      ],
+      "externalReferences": [
+        {
+          "url": "imago-sdk_1.6.8.3-1_arm64.deb",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "64845cdb99461676fe65fc56892f2fd4d03a1b614823dbd5117eaf4d982c666f897cb8eae3750f1bb55fd369535012041c4739338412f4adfc48df49e50d3ecb"
+            }
+          ]
+        }
+      ],
+      "components": [
+        {
+          "type": "library",
+          "bom-ref": "bin-libAGEXHAL.so.1.6.8.3-20cce1",
+          "name": "libAGEXHAL.so.1.6.8.3",
+          "version": "1.6.8.3-1",
+          "licenses": [
+            {
+              "expression": "BSD-2-Clause",
+              "acknowledgement": "declared"
+            }
+          ],
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "983aaf437853b95d6aee4dcb8623aeee026c851d15311fbb39a65158499b089cd23820750b782b44954bac52fef5a3597170e6200e09247971207d05d269db90"
+            }
+          ]
+        },
+        {
+          "type": "library",
+          "bom-ref": "bin-libVIBInterface.so.1.6.8.3-5531a6",
+          "name": "libVIBInterface.so.1.6.8.3",
+          "version": "1.6.8.3-1",
+          "licenses": [
+            {
+              "expression": "BSD-2-Clause",
+              "acknowledgement": "declared"
+            }
+          ],
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "24fb0f7d53af1c9148080496d6fb9f3b0a8cc5cb62ad9067038b123980f20fce8f0b39386952831885bfc34f296c80c128669e70f373af3c78d668148b96921c"
+            }
+          ]
+        },
+        {
+          "type": "library",
+          "bom-ref": "bin-libVSHAL.so.1.0.3.0-d268b9",
+          "name": "libVSHAL.so.1.0.3.0",
+          "version": "1.6.8.3-1",
+          "licenses": [
+            {
+              "expression": "BSD-2-Clause",
+              "acknowledgement": "declared"
+            }
+          ],
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "e90c2297803bce6463ec1b1fc2d556272d6cfcead9daea4c6a9d37f42c6a53b7b9f031214dffc4d9e20555bde45871e57ac24462e162cc802706117c8c43d9c9"
+            }
+          ]
+        },
+        {
+          "type": "device-driver",
+          "bom-ref": "dkms-agexpcidrv-1",
+          "name": "agexpcidrv",
+          "version": "1.1.9.3",
+          "licenses": [
+            {
+              "expression": "GPL-2.0",
+              "acknowledgement": "declared"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "dep-libstdc++-4.9-dev",
+      "name": "libstdc++-4.9-dev",
+      "version": ">=4.9.2",
+      "purl": "pkg:deb/debian/libstdc%2B%2B-4.9-dev@4.9.2?arch=arm64",
+      "scope": "required",
+      "isExternal": true
+    },
+    {
+      "type": "library",
+      "bom-ref": "dep-libc6",
+      "name": "libc6",
+      "version": "unspecified",
+      "purl": "pkg:deb/debian/libc6?arch=arm64",
+      "scope": "required",
+      "isExternal": true
+    },
+    {
+      "type": "library",
+      "bom-ref": "dep-dkms",
+      "name": "dkms",
+      "version": "unspecified",
+      "purl": "pkg:deb/debian/dkms?arch=arm64",
+      "scope": "required",
+      "isExternal": true
+    },
+    {
+      "type": "library",
+      "bom-ref": "dep-build-essential",
+      "name": "build-essential",
+      "version": "unspecified",
+      "purl": "pkg:deb/debian/build-essential?arch=arm64",
+      "scope": "required",
+      "isExternal": true
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "CDXRef-DOCUMENT",
+      "dependsOn": [
+        "bin-libAGEXHAL.so.1.6.8.3-20cce1",
+        "bin-libVIBInterface.so.1.6.8.3-5531a6",
+        "bin-libVSHAL.so.1.0.3.0-d268b9",
+        "dkms-agexpcidrv-1",
+        "dep-libstdc++-4.9-dev",
+        "dep-libc6",
+        "dep-dkms",
+        "dep-build-essential"
+      ]
+    },
+    {
+      "ref": "bin-libAGEXHAL.so.1.6.8.3-20cce1",
+      "dependsOn": []
+    },
+    {
+      "ref": "bin-libVIBInterface.so.1.6.8.3-5531a6",
+      "dependsOn": []
+    },
+    {
+      "ref": "bin-libVSHAL.so.1.0.3.0-d268b9",
+      "dependsOn": []
+    },
+    {
+      "ref": "dkms-agexpcidrv-1",
+      "dependsOn": []
+    },
+    {
+      "ref": "dep-libstdc++-4.9-dev",
+      "dependsOn": []
+    },
+    {
+      "ref": "dep-libc6",
+      "dependsOn": []
+    },
+    {
+      "ref": "dep-dkms",
+      "dependsOn": []
+    },
+    {
+      "ref": "dep-build-essential",
+      "dependsOn": []
+    }
+  ]
+}
