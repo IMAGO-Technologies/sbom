@@ -51,13 +51,19 @@ jobs:
           echo "name: SBOMs and Vulnerability Reports" > html/_config.yml
           echo "title: null" >> html/_config.yml
           cat << 'EOF' > html/index.md
-          # IMAGO Technologies SBOMs and Vulnerability Reports
+          # IMAGO Technologies: SBOMs and Vulnerability Reports
 
           SBOMs are provided in CycloneDX JSON format.
 
           All SBOMs are scanned for known vulnerabilities on a regular basis using [grype](https://github.com/anchore/grype).
-          The vulnerability report contains a table with affected packages and the CVE names. Each entry also contains a link to the
-          Security Bug Tracker of the used Linux distribution which provides more information.
+          The vulnerability report contains a table with affected packages and the CVE IDs with a link to Security Bug Tracker
+          of the used Linux distribution which provides more information. Entries are sorted by a calculated risk score by
+          combining EPSS scores (likelihood of exploitation) and CVSS scores (potential damage), see
+          [Understanding Grype results](https://oss.anchore.com/docs/guides/vulnerability/interpreting-results/) for details.
+
+          ## Table of contents
+          - [Linux Images](#linux-images)
+          - [ViewIT](#viewit)
 
           ## Linux Images
 
