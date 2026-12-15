@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:9cffd5d1-62bb-4b7d-bfab-6fb8475f11ef",
+  "serialNumber": "urn:uuid:7d6e8986-16b1-48d0-a21f-155836475204",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-11-09T08:56:40Z",
+    "timestamp": "2026-12-11T11:35:22Z",
     "lifecycles": [
       {
         "phase": "operations"
@@ -24,9 +24,6 @@
       "type": "application",
       "bom-ref": "CDXRef-DOCUMENT",
       "name": "ubuntu-24.04-Package-idc-encoder-gstreamer"
-    },
-    "distributionConstraints": {
-      "tlp": "CLEAR"
     }
   },
   "components": [
@@ -50,6 +47,7 @@
           "license": {
             "id": "BSD-2-Clause",
             "url": "https://opensource.org/licenses/BSD-2-Clause",
+            "name": "BSD 2-Clause \"Simplified\" License",
             "acknowledgement": "concluded"
           }
         }
@@ -62,7 +60,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/idc-encoder-gstreamer@1.9.1.0-ubuntu24.04?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/imago/idc-encoder-gstreamer@1.9.1.0-ubuntu24.04?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -90,6 +88,7 @@
           "license": {
             "id": "BSL-1.0",
             "url": "http://www.boost.org/LICENSE_1_0.txt",
+            "name": "Boost Software License 1.0",
             "acknowledgement": "concluded"
           }
         }
@@ -130,6 +129,7 @@
           "license": {
             "id": "BSL-1.0",
             "url": "http://www.boost.org/LICENSE_1_0.txt",
+            "name": "Boost Software License 1.0",
             "acknowledgement": "concluded"
           }
         }
@@ -154,7 +154,7 @@
       "type": "library",
       "bom-ref": "4-libc6",
       "name": "libc6",
-      "version": "2.39-0ubuntu8.9",
+      "version": "2.39-0ubuntu8.13",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -163,7 +163,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libc6:2.39-0ubuntu8.9:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libc6:2.39-0ubuntu8.13:*:*:*:*:*:*:*",
       "description": "GNU C Library: Shared libraries",
       "externalReferences": [
         {
@@ -172,7 +172,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libc6@2.39-0ubuntu8.9?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/libc6@2.39-0ubuntu8.13?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
@@ -266,6 +266,7 @@
           "license": {
             "id": "LGPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.0-standalone.html",
+            "name": "GNU Library General Public License v2 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -306,6 +307,7 @@
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -346,6 +348,7 @@
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -370,7 +373,7 @@
       "type": "library",
       "bom-ref": "11-libmount1",
       "name": "libmount1",
-      "version": "2.39.3-9ubuntu6.6",
+      "version": "2.39.3-9ubuntu6.7",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -379,13 +382,14 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libmount1:2.39.3-9ubuntu6.6:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libmount1:2.39.3-9ubuntu6.7:*:*:*:*:*:*:*",
       "description": "device mounting library",
       "licenses": [
         {
           "license": {
             "id": "GPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+            "name": "GNU General Public License v2.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -398,7 +402,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libmount1@2.39.3-9ubuntu6.6?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libmount1@2.39.3-9ubuntu6.7?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -410,7 +414,7 @@
       "type": "library",
       "bom-ref": "12-libblkid1",
       "name": "libblkid1",
-      "version": "2.39.3-9ubuntu6.6",
+      "version": "2.39.3-9ubuntu6.7",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -419,13 +423,14 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libblkid1:2.39.3-9ubuntu6.6:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libblkid1:2.39.3-9ubuntu6.7:*:*:*:*:*:*:*",
       "description": "block device ID library",
       "licenses": [
         {
           "license": {
             "id": "GPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+            "name": "GNU General Public License v2.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -438,7 +443,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libblkid1@2.39.3-9ubuntu6.6?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libblkid1@2.39.3-9ubuntu6.7?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -528,6 +533,7 @@
           "license": {
             "id": "Zlib",
             "url": "http://www.zlib.net/zlib_license.html",
+            "name": "zlib License",
             "acknowledgement": "concluded"
           }
         }
@@ -552,7 +558,7 @@
       "type": "library",
       "bom-ref": "16-libgstreamer-plugins-base1.0-0",
       "name": "libgstreamer-plugins-base1.0-0",
-      "version": "1.24.2-1ubuntu0.5",
+      "version": "1.24.2-1ubuntu0.8",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -561,13 +567,14 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libgstreamer-plugins-base1.0-0:1.24.2-1ubuntu0.5:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libgstreamer-plugins-base1.0-0:1.24.2-1ubuntu0.8:*:*:*:*:*:*:*",
       "description": "GStreamer libraries from the \"base\" set",
       "licenses": [
         {
           "license": {
             "id": "LGPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.0-standalone.html",
+            "name": "GNU Library General Public License v2 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -580,7 +587,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libgstreamer-plugins-base1.0-0@1.24.2-1ubuntu0.5?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libgstreamer-plugins-base1.0-0@1.24.2-1ubuntu0.8?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -640,7 +647,7 @@
       "type": "library",
       "bom-ref": "19-libgstreamer1.0-0",
       "name": "libgstreamer1.0-0",
-      "version": "1.24.2-1ubuntu0.1",
+      "version": "1.24.2-1ubuntu0.2",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -649,13 +656,14 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libgstreamer1.0-0:1.24.2-1ubuntu0.1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libgstreamer1.0-0:1.24.2-1ubuntu0.2:*:*:*:*:*:*:*",
       "description": "Core GStreamer libraries and elements",
       "licenses": [
         {
           "license": {
             "id": "LGPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.0-standalone.html",
+            "name": "GNU Library General Public License v2 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -668,7 +676,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libgstreamer1.0-0@1.24.2-1ubuntu0.1?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libgstreamer1.0-0@1.24.2-1ubuntu0.2?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -717,7 +725,7 @@
       "type": "library",
       "bom-ref": "21-libdw1t64",
       "name": "libdw1t64",
-      "version": "0.190-1.1ubuntu0.1",
+      "version": "0.190-1.1ubuntu0.2",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -726,13 +734,14 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libdw1t64:0.190-1.1ubuntu0.1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libdw1t64:0.190-1.1ubuntu0.2:*:*:*:*:*:*:*",
       "description": "library that provides access to the DWARF debug information",
       "licenses": [
         {
           "license": {
             "id": "GPL-3.0-or-later",
             "url": "https://www.gnu.org/licenses/gpl-3.0-standalone.html",
+            "name": "GNU General Public License v3.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -745,7 +754,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libdw1t64@0.190-1.1ubuntu0.1?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libdw1t64@0.190-1.1ubuntu0.2?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -788,7 +797,7 @@
       "type": "library",
       "bom-ref": "23-libelf1t64",
       "name": "libelf1t64",
-      "version": "0.190-1.1ubuntu0.1",
+      "version": "0.190-1.1ubuntu0.2",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -797,13 +806,14 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libelf1t64:0.190-1.1ubuntu0.1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libelf1t64:0.190-1.1ubuntu0.2:*:*:*:*:*:*:*",
       "description": "library to read and write ELF files",
       "licenses": [
         {
           "license": {
             "id": "GPL-3.0-or-later",
             "url": "https://www.gnu.org/licenses/gpl-3.0-standalone.html",
+            "name": "GNU General Public License v3.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -816,7 +826,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libelf1t64@0.190-1.1ubuntu0.1?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libelf1t64@0.190-1.1ubuntu0.2?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -912,6 +922,7 @@
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -1014,6 +1025,7 @@
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -1038,7 +1050,7 @@
       "type": "library",
       "bom-ref": "30-gstreamer1.0-plugins-base",
       "name": "gstreamer1.0-plugins-base",
-      "version": "1.24.2-1ubuntu0.5",
+      "version": "1.24.2-1ubuntu0.8",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -1047,13 +1059,14 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:gstreamer1.0-plugins-base:1.24.2-1ubuntu0.5:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:gstreamer1.0-plugins-base:1.24.2-1ubuntu0.8:*:*:*:*:*:*:*",
       "description": "GStreamer plugins from the \"base\" set",
       "licenses": [
         {
           "license": {
             "id": "LGPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.0-standalone.html",
+            "name": "GNU Library General Public License v2 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -1066,7 +1079,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/gstreamer1.0-plugins-base@1.24.2-1ubuntu0.5?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/gstreamer1.0-plugins-base@1.24.2-1ubuntu0.8?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -1094,6 +1107,7 @@
           "license": {
             "id": "GPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+            "name": "GNU General Public License v2.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -1134,6 +1148,7 @@
           "license": {
             "id": "BSD-3-Clause",
             "url": "https://opensource.org/licenses/BSD-3-Clause",
+            "name": "BSD 3-Clause \"New\" or \"Revised\" License",
             "acknowledgement": "concluded"
           }
         }
@@ -1174,6 +1189,7 @@
           "license": {
             "id": "BSD-3-Clause",
             "url": "https://opensource.org/licenses/BSD-3-Clause",
+            "name": "BSD 3-Clause \"New\" or \"Revised\" License",
             "acknowledgement": "concluded"
           }
         }
@@ -1214,6 +1230,7 @@
           "license": {
             "id": "BSD-3-Clause",
             "url": "https://opensource.org/licenses/BSD-3-Clause",
+            "name": "BSD 3-Clause \"New\" or \"Revised\" License",
             "acknowledgement": "concluded"
           }
         }
@@ -1287,7 +1304,7 @@
       "type": "library",
       "bom-ref": "37-libexpat1",
       "name": "libexpat1",
-      "version": "2.6.1-2ubuntu0.6",
+      "version": "2.6.1-2ubuntu0.9",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -1296,13 +1313,14 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libexpat1:2.6.1-2ubuntu0.6:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libexpat1:2.6.1-2ubuntu0.9:*:*:*:*:*:*:*",
       "description": "XML parsing C library - runtime library",
       "licenses": [
         {
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -1315,7 +1333,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libexpat1@2.6.1-2ubuntu0.6?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libexpat1@2.6.1-2ubuntu0.9?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -1343,6 +1361,7 @@
           "license": {
             "id": "FTL",
             "url": "http://freetype.fis.uniroma2.it/FTL.TXT",
+            "name": "Freetype Project License",
             "acknowledgement": "concluded"
           }
         }
@@ -1383,6 +1402,7 @@
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -1423,6 +1443,7 @@
           "license": {
             "id": "Libpng",
             "url": "http://www.libpng.org/pub/png/src/libpng-LICENSE.txt",
+            "name": "libpng License",
             "acknowledgement": "concluded"
           }
         }
@@ -1488,6 +1509,7 @@
           "license": {
             "id": "Bitstream-Vera",
             "url": "https://web.archive.org/web/20080207013128/http://www.gnome.org/fonts/",
+            "name": "Bitstream Vera Font License",
             "acknowledgement": "concluded"
           }
         }
@@ -1528,6 +1550,7 @@
           "license": {
             "id": "Bitstream-Vera",
             "url": "https://web.archive.org/web/20080207013128/http://www.gnome.org/fonts/",
+            "name": "Bitstream Vera Font License",
             "acknowledgement": "concluded"
           }
         }
@@ -1668,6 +1691,7 @@
           "license": {
             "id": "BSD-3-Clause",
             "url": "https://opensource.org/licenses/BSD-3-Clause",
+            "name": "BSD 3-Clause \"New\" or \"Revised\" License",
             "acknowledgement": "concluded"
           }
         }
@@ -1708,6 +1732,7 @@
           "license": {
             "id": "BSD-3-Clause",
             "url": "https://opensource.org/licenses/BSD-3-Clause",
+            "name": "BSD 3-Clause \"New\" or \"Revised\" License",
             "acknowledgement": "concluded"
           }
         }
@@ -1816,7 +1841,7 @@
       "type": "library",
       "bom-ref": "55-libxrender1",
       "name": "libxrender1",
-      "version": "1:0.9.10-1.1build1",
+      "version": "1:0.9.10-1.1ubuntu0.1",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -1825,9 +1850,9 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libxrender1:1\\:0.9.10-1.1build1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libxrender1:1\\:0.9.10-1.1ubuntu0.1:*:*:*:*:*:*:*",
       "description": "X Rendering Extension client library",
-      "purl": "pkg:deb/ubuntu/libxrender1@1:0.9.10-1.1build1?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/libxrender1@1:0.9.10-1.1ubuntu0.1?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
@@ -1849,6 +1874,7 @@
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -1889,6 +1915,7 @@
           "license": {
             "id": "BSD-3-Clause",
             "url": "https://opensource.org/licenses/BSD-3-Clause",
+            "name": "BSD 3-Clause \"New\" or \"Revised\" License",
             "acknowledgement": "concluded"
           }
         }
@@ -1929,6 +1956,7 @@
           "license": {
             "id": "BSD-3-Clause",
             "url": "https://opensource.org/licenses/BSD-3-Clause",
+            "name": "BSD 3-Clause \"New\" or \"Revised\" License",
             "acknowledgement": "concluded"
           }
         }
@@ -1953,7 +1981,7 @@
       "type": "library",
       "bom-ref": "59-gstreamer1.0-plugins-good",
       "name": "gstreamer1.0-plugins-good",
-      "version": "1.24.2-1ubuntu1.8",
+      "version": "1.24.2-1ubuntu1.11",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -1962,13 +1990,14 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:gstreamer1.0-plugins-good:1.24.2-1ubuntu1.8:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:gstreamer1.0-plugins-good:1.24.2-1ubuntu1.11:*:*:*:*:*:*:*",
       "description": "GStreamer plugins from the \"good\" set",
       "licenses": [
         {
           "license": {
             "id": "LGPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.0-standalone.html",
+            "name": "GNU Library General Public License v2 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -1981,7 +2010,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/gstreamer1.0-plugins-good@1.24.2-1ubuntu1.8?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/gstreamer1.0-plugins-good@1.24.2-1ubuntu1.11?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -2009,6 +2038,7 @@
           "license": {
             "id": "LGPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.0-standalone.html",
+            "name": "GNU Library General Public License v2 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -2049,6 +2079,7 @@
           "license": {
             "id": "GPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+            "name": "GNU General Public License v2.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -2089,6 +2120,7 @@
           "license": {
             "id": "X11",
             "url": "http://www.xfree86.org/3.3.6/COPYRIGHT2.html#3",
+            "name": "X11 License",
             "acknowledgement": "concluded"
           }
         }
@@ -2129,6 +2161,7 @@
           "license": {
             "id": "X11",
             "url": "http://www.xfree86.org/3.3.6/COPYRIGHT2.html#3",
+            "name": "X11 License",
             "acknowledgement": "concluded"
           }
         }
@@ -2153,7 +2186,7 @@
       "type": "library",
       "bom-ref": "64-libslang2",
       "name": "libslang2",
-      "version": "2.3.3-3build2",
+      "version": "2.3.3-3ubuntu0.1",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -2162,13 +2195,14 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libslang2:2.3.3-3build2:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libslang2:2.3.3-3ubuntu0.1:*:*:*:*:*:*:*",
       "description": "S-Lang programming library - runtime version",
       "licenses": [
         {
           "license": {
             "id": "GPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+            "name": "GNU General Public License v2.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -2181,7 +2215,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libslang2@2.3.3-3build2?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libslang2@2.3.3-3ubuntu0.1?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -2209,6 +2243,7 @@
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -2304,6 +2339,7 @@
           "license": {
             "id": "X11",
             "url": "http://www.xfree86.org/3.3.6/COPYRIGHT2.html#3",
+            "name": "X11 License",
             "acknowledgement": "concluded"
           }
         }
@@ -2368,6 +2404,7 @@
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -2559,7 +2596,7 @@
       "type": "library",
       "bom-ref": "76-libicu74",
       "name": "libicu74",
-      "version": "74.2-1ubuntu3.1",
+      "version": "74.2-1ubuntu3.3",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -2568,13 +2605,14 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libicu74:74.2-1ubuntu3.1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libicu74:74.2-1ubuntu3.3:*:*:*:*:*:*:*",
       "description": "International Components for Unicode",
       "licenses": [
         {
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -2587,7 +2625,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libicu74@74.2-1ubuntu3.1?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libicu74@74.2-1ubuntu3.3?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -2615,6 +2653,7 @@
           "license": {
             "id": "LGPL-2.1-only",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 only",
             "acknowledgement": "concluded"
           }
         }
@@ -2663,7 +2702,7 @@
       "type": "library",
       "bom-ref": "79-libtiff6",
       "name": "libtiff6",
-      "version": "4.5.1+git230720-4ubuntu2.5",
+      "version": "4.5.1+git230720-4ubuntu2.7",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -2672,7 +2711,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libtiff6:4.5.1\\+git230720-4ubuntu2.5:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libtiff6:4.5.1\\+git230720-4ubuntu2.7:*:*:*:*:*:*:*",
       "description": "Tag Image File Format (TIFF) library",
       "copyright": "Copyright: 1988-1997 Sam Leffler",
       "externalReferences": [
@@ -2682,7 +2721,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libtiff6@4.5.1+git230720-4ubuntu2.5?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libtiff6@4.5.1+git230720-4ubuntu2.7?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -2710,6 +2749,7 @@
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -2750,6 +2790,7 @@
           "license": {
             "id": "GPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+            "name": "GNU General Public License v2.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -2790,6 +2831,7 @@
           "license": {
             "id": "Apache-2.0",
             "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "name": "Apache License 2.0",
             "acknowledgement": "concluded"
           }
         }
@@ -2830,6 +2872,7 @@
           "license": {
             "id": "BSD-3-Clause",
             "url": "https://opensource.org/licenses/BSD-3-Clause",
+            "name": "BSD 3-Clause \"New\" or \"Revised\" License",
             "acknowledgement": "concluded"
           }
         }
@@ -2870,6 +2913,7 @@
           "license": {
             "id": "BSD-3-Clause",
             "url": "https://opensource.org/licenses/BSD-3-Clause",
+            "name": "BSD 3-Clause \"New\" or \"Revised\" License",
             "acknowledgement": "concluded"
           }
         }
@@ -2894,7 +2938,7 @@
       "type": "library",
       "bom-ref": "85-libgstreamer-plugins-good1.0-0",
       "name": "libgstreamer-plugins-good1.0-0",
-      "version": "1.24.2-1ubuntu1.8",
+      "version": "1.24.2-1ubuntu1.11",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -2903,13 +2947,14 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libgstreamer-plugins-good1.0-0:1.24.2-1ubuntu1.8:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libgstreamer-plugins-good1.0-0:1.24.2-1ubuntu1.11:*:*:*:*:*:*:*",
       "description": "GStreamer development files for libraries from the \"good\" set",
       "licenses": [
         {
           "license": {
             "id": "LGPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.0-standalone.html",
+            "name": "GNU Library General Public License v2 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -2922,7 +2967,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libgstreamer-plugins-good1.0-0@1.24.2-1ubuntu1.8?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libgstreamer-plugins-good1.0-0@1.24.2-1ubuntu1.11?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -2950,6 +2995,7 @@
           "license": {
             "id": "LGPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.0-standalone.html",
+            "name": "GNU Library General Public License v2 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -2974,7 +3020,7 @@
       "type": "library",
       "bom-ref": "87-libudev1",
       "name": "libudev1",
-      "version": "255.4-1ubuntu8.18",
+      "version": "255.4-1ubuntu8.19",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -2983,13 +3029,14 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libudev1:255.4-1ubuntu8.18:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libudev1:255.4-1ubuntu8.19:*:*:*:*:*:*:*",
       "description": "libudev shared library",
       "licenses": [
         {
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -3002,7 +3049,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libudev1@255.4-1ubuntu8.18?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libudev1@255.4-1ubuntu8.19?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -3054,6 +3101,7 @@
           "license": {
             "id": "LGPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.0-standalone.html",
+            "name": "GNU Library General Public License v2 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -3094,6 +3142,7 @@
           "license": {
             "id": "LGPL-2.1-only",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 only",
             "acknowledgement": "concluded"
           }
         }
@@ -3134,6 +3183,7 @@
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -3174,6 +3224,7 @@
           "license": {
             "id": "GPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+            "name": "GNU General Public License v2.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -3214,6 +3265,7 @@
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -3238,7 +3290,7 @@
       "type": "library",
       "bom-ref": "94-libdbus-1-3",
       "name": "libdbus-1-3",
-      "version": "1.14.10-4ubuntu4.1",
+      "version": "1.14.10-4ubuntu4.2",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -3247,7 +3299,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libdbus-1-3:1.14.10-4ubuntu4.1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libdbus-1-3:1.14.10-4ubuntu4.2:*:*:*:*:*:*:*",
       "description": "simple interprocess messaging system (library)",
       "copyright": "Copyright:  1994-2020 dbus contributors, see source code for details",
       "externalReferences": [
@@ -3257,7 +3309,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libdbus-1-3@1.14.10-4ubuntu4.1?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libdbus-1-3@1.14.10-4ubuntu4.2?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -3269,7 +3321,7 @@
       "type": "library",
       "bom-ref": "95-libsystemd0",
       "name": "libsystemd0",
-      "version": "255.4-1ubuntu8.18",
+      "version": "255.4-1ubuntu8.19",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -3278,13 +3330,14 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libsystemd0:255.4-1ubuntu8.18:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libsystemd0:255.4-1ubuntu8.19:*:*:*:*:*:*:*",
       "description": "systemd utility library",
       "licenses": [
         {
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -3297,7 +3350,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libsystemd0@255.4-1ubuntu8.18?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libsystemd0@255.4-1ubuntu8.19?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -3349,6 +3402,7 @@
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -3389,6 +3443,7 @@
           "license": {
             "id": "BSD-2-Clause",
             "url": "https://opensource.org/licenses/BSD-2-Clause",
+            "name": "BSD 2-Clause \"Simplified\" License",
             "acknowledgement": "concluded"
           }
         }
@@ -3413,7 +3468,7 @@
       "type": "library",
       "bom-ref": "99-libsndfile1",
       "name": "libsndfile1",
-      "version": "1.2.2-1ubuntu5.24.04.1",
+      "version": "1.2.2-1ubuntu5.24.04.3",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -3422,13 +3477,14 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libsndfile1:1.2.2-1ubuntu5.24.04.1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libsndfile1:1.2.2-1ubuntu5.24.04.3:*:*:*:*:*:*:*",
       "description": "Library for reading/writing audio files",
       "licenses": [
         {
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -3441,7 +3497,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libsndfile1@1.2.2-1ubuntu5.24.04.1?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libsndfile1@1.2.2-1ubuntu5.24.04.3?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -3486,6 +3542,7 @@
           "license": {
             "id": "LGPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.0-standalone.html",
+            "name": "GNU Library General Public License v2 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -3510,7 +3567,7 @@
       "type": "library",
       "bom-ref": "102-libspeex1",
       "name": "libspeex1",
-      "version": "1.2.1-2ubuntu2.24.04.1",
+      "version": "1.2.1-2ubuntu2.24.04.2",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -3519,13 +3576,14 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libspeex1:1.2.1-2ubuntu2.24.04.1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libspeex1:1.2.1-2ubuntu2.24.04.2:*:*:*:*:*:*:*",
       "description": "The Speex codec runtime library",
       "licenses": [
         {
           "license": {
             "id": "BSD-3-Clause",
             "url": "https://opensource.org/licenses/BSD-3-Clause",
+            "name": "BSD 3-Clause \"New\" or \"Revised\" License",
             "acknowledgement": "concluded"
           }
         }
@@ -3538,7 +3596,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libspeex1@1.2.1-2ubuntu2.24.04.1?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libspeex1@1.2.1-2ubuntu2.24.04.2?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -3550,7 +3608,7 @@
       "type": "library",
       "bom-ref": "103-libssl3t64",
       "name": "libssl3t64",
-      "version": "3.0.13-0ubuntu3.16",
+      "version": "3.0.13-0ubuntu3.18",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -3559,13 +3617,14 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libssl3t64:3.0.13-0ubuntu3.16:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libssl3t64:3.0.13-0ubuntu3.18:*:*:*:*:*:*:*",
       "description": "Secure Sockets Layer toolkit - shared libraries",
       "licenses": [
         {
           "license": {
             "id": "Apache-2.0",
             "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "name": "Apache License 2.0",
             "acknowledgement": "concluded"
           }
         }
@@ -3578,7 +3637,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libssl3t64@3.0.13-0ubuntu3.16?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libssl3t64@3.0.13-0ubuntu3.18?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -3590,7 +3649,7 @@
       "type": "library",
       "bom-ref": "104-libtag1v5",
       "name": "libtag1v5",
-      "version": "1.13.1-1build1",
+      "version": "1.13.1-1ubuntu0.1",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -3599,7 +3658,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libtag1v5:1.13.1-1build1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libtag1v5:1.13.1-1ubuntu0.1:*:*:*:*:*:*:*",
       "description": "audio meta-data library",
       "licenses": [
         {
@@ -3615,7 +3674,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libtag1v5@1.13.1-1build1?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libtag1v5@1.13.1-1ubuntu0.1?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -3627,7 +3686,7 @@
       "type": "library",
       "bom-ref": "105-libtag1v5-vanilla",
       "name": "libtag1v5-vanilla",
-      "version": "1.13.1-1build1",
+      "version": "1.13.1-1ubuntu0.1",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -3636,7 +3695,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libtag1v5-vanilla:1.13.1-1build1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libtag1v5-vanilla:1.13.1-1ubuntu0.1:*:*:*:*:*:*:*",
       "description": "audio meta-data library - vanilla flavour",
       "licenses": [
         {
@@ -3652,7 +3711,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libtag1v5-vanilla@1.13.1-1build1?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libtag1v5-vanilla@1.13.1-1ubuntu0.1?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -3680,6 +3739,7 @@
           "license": {
             "id": "LGPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.0-standalone.html",
+            "name": "GNU Library General Public License v2 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -3720,6 +3780,7 @@
           "license": {
             "id": "GPL-2.0-only",
             "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+            "name": "GNU General Public License v2.0 only",
             "acknowledgement": "concluded"
           }
         }
@@ -3760,6 +3821,7 @@
           "license": {
             "id": "GPL-2.0-only",
             "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+            "name": "GNU General Public License v2.0 only",
             "acknowledgement": "concluded"
           }
         }
@@ -3800,6 +3862,7 @@
           "license": {
             "id": "BSD-3-Clause",
             "url": "https://opensource.org/licenses/BSD-3-Clause",
+            "name": "BSD 3-Clause \"New\" or \"Revised\" License",
             "acknowledgement": "concluded"
           }
         }
@@ -3840,6 +3903,7 @@
           "license": {
             "id": "BSD-3-Clause",
             "url": "https://opensource.org/licenses/BSD-3-Clause",
+            "name": "BSD 3-Clause \"New\" or \"Revised\" License",
             "acknowledgement": "concluded"
           }
         }
@@ -3946,7 +4010,7 @@
       "type": "library",
       "bom-ref": "115-libsoup-3.0-0",
       "name": "libsoup-3.0-0",
-      "version": "3.4.4-5ubuntu0.10",
+      "version": "3.4.4-5ubuntu0.11",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -3955,13 +4019,14 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libsoup-3.0-0:3.4.4-5ubuntu0.10:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libsoup-3.0-0:3.4.4-5ubuntu0.11:*:*:*:*:*:*:*",
       "description": "HTTP library implementation in C -- Shared library",
       "licenses": [
         {
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -3974,7 +4039,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libsoup-3.0-0@3.4.4-5ubuntu0.10?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libsoup-3.0-0@3.4.4-5ubuntu0.11?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -4174,6 +4239,7 @@
           "license": {
             "id": "GPL-3.0-or-later",
             "url": "https://www.gnu.org/licenses/gpl-3.0-standalone.html",
+            "name": "GNU General Public License v3.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -4251,6 +4317,7 @@
           "license": {
             "id": "BSD-3-Clause",
             "url": "https://opensource.org/licenses/BSD-3-Clause",
+            "name": "BSD 3-Clause \"New\" or \"Revised\" License",
             "acknowledgement": "concluded"
           }
         }
@@ -4315,6 +4382,7 @@
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -4355,6 +4423,7 @@
           "license": {
             "id": "curl",
             "url": "https://github.com/bagder/curl/blob/master/COPYING",
+            "name": "curl License",
             "acknowledgement": "concluded"
           }
         }
@@ -4379,7 +4448,7 @@
       "type": "library",
       "bom-ref": "127-libgssapi-krb5-2",
       "name": "libgssapi-krb5-2",
-      "version": "1.20.1-6ubuntu2.10",
+      "version": "1.20.1-6ubuntu2.12",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -4388,7 +4457,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libgssapi-krb5-2:1.20.1-6ubuntu2.10:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libgssapi-krb5-2:1.20.1-6ubuntu2.12:*:*:*:*:*:*:*",
       "description": "MIT Kerberos runtime libraries - krb5 GSS-API Mechanism",
       "copyright": "Copyright: Copyright (C) 1985-2022 by the Massachusetts Institute of Technology.",
       "externalReferences": [
@@ -4398,13 +4467,13 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libgssapi-krb5-2@1.20.1-6ubuntu2.10?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/libgssapi-krb5-2@1.20.1-6ubuntu2.12?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
       "bom-ref": "128-libkrb5-3",
       "name": "libkrb5-3",
-      "version": "1.20.1-6ubuntu2.10",
+      "version": "1.20.1-6ubuntu2.12",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -4413,7 +4482,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libkrb5-3:1.20.1-6ubuntu2.10:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libkrb5-3:1.20.1-6ubuntu2.12:*:*:*:*:*:*:*",
       "description": "MIT Kerberos runtime libraries",
       "copyright": "Copyright: Copyright (C) 1985-2022 by the Massachusetts Institute of Technology.",
       "externalReferences": [
@@ -4423,13 +4492,13 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libkrb5-3@1.20.1-6ubuntu2.10?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/libkrb5-3@1.20.1-6ubuntu2.12?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
       "bom-ref": "129-libkrb5support0",
       "name": "libkrb5support0",
-      "version": "1.20.1-6ubuntu2.10",
+      "version": "1.20.1-6ubuntu2.12",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -4438,7 +4507,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libkrb5support0:1.20.1-6ubuntu2.10:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libkrb5support0:1.20.1-6ubuntu2.12:*:*:*:*:*:*:*",
       "description": "MIT Kerberos runtime libraries - Support library",
       "copyright": "Copyright: Copyright (C) 1985-2022 by the Massachusetts Institute of Technology.",
       "externalReferences": [
@@ -4448,7 +4517,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libkrb5support0@1.20.1-6ubuntu2.10?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/libkrb5support0@1.20.1-6ubuntu2.12?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
@@ -4470,6 +4539,7 @@
           "license": {
             "id": "GPL-2.0-only",
             "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+            "name": "GNU General Public License v2.0 only",
             "acknowledgement": "concluded"
           }
         }
@@ -4494,7 +4564,7 @@
       "type": "library",
       "bom-ref": "131-libk5crypto3",
       "name": "libk5crypto3",
-      "version": "1.20.1-6ubuntu2.10",
+      "version": "1.20.1-6ubuntu2.12",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -4503,7 +4573,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libk5crypto3:1.20.1-6ubuntu2.10:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libk5crypto3:1.20.1-6ubuntu2.12:*:*:*:*:*:*:*",
       "description": "MIT Kerberos runtime libraries - Crypto Library",
       "copyright": "Copyright: Copyright (C) 1985-2022 by the Massachusetts Institute of Technology.",
       "externalReferences": [
@@ -4513,7 +4583,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libk5crypto3@1.20.1-6ubuntu2.10?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/libk5crypto3@1.20.1-6ubuntu2.12?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
@@ -4535,6 +4605,7 @@
           "license": {
             "id": "GPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+            "name": "GNU General Public License v2.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -4575,6 +4646,7 @@
           "license": {
             "id": "OLDAP-2.8",
             "url": "http://www.openldap.org/software/release/license.html",
+            "name": "Open LDAP Public License v2.8",
             "acknowledgement": "concluded"
           }
         }
@@ -4599,7 +4671,7 @@
       "type": "library",
       "bom-ref": "134-libsasl2-2",
       "name": "libsasl2-2",
-      "version": "2.1.28+dfsg1-5ubuntu3.1",
+      "version": "2.1.28+dfsg1-5ubuntu3.2",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -4608,13 +4680,14 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libsasl2-2:2.1.28\\+dfsg1-5ubuntu3.1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libsasl2-2:2.1.28\\+dfsg1-5ubuntu3.2:*:*:*:*:*:*:*",
       "description": "Cyrus SASL - authentication abstraction library",
       "licenses": [
         {
           "license": {
             "id": "BSD-3-Clause-Attribution",
             "url": "https://fedoraproject.org/wiki/Licensing/BSD_with_Attribution",
+            "name": "BSD with attribution",
             "acknowledgement": "concluded"
           }
         }
@@ -4627,7 +4700,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libsasl2-2@2.1.28+dfsg1-5ubuntu3.1?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libsasl2-2@2.1.28+dfsg1-5ubuntu3.2?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -4639,7 +4712,7 @@
       "type": "library",
       "bom-ref": "135-libsasl2-modules-db",
       "name": "libsasl2-modules-db",
-      "version": "2.1.28+dfsg1-5ubuntu3.1",
+      "version": "2.1.28+dfsg1-5ubuntu3.2",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -4648,13 +4721,14 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libsasl2-modules-db:2.1.28\\+dfsg1-5ubuntu3.1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libsasl2-modules-db:2.1.28\\+dfsg1-5ubuntu3.2:*:*:*:*:*:*:*",
       "description": "Cyrus SASL - pluggable authentication modules (DB)",
       "licenses": [
         {
           "license": {
             "id": "BSD-3-Clause-Attribution",
             "url": "https://fedoraproject.org/wiki/Licensing/BSD_with_Attribution",
+            "name": "BSD with attribution",
             "acknowledgement": "concluded"
           }
         }
@@ -4667,7 +4741,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libsasl2-modules-db@2.1.28+dfsg1-5ubuntu3.1?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libsasl2-modules-db@2.1.28+dfsg1-5ubuntu3.2?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -4716,7 +4790,7 @@
       "type": "library",
       "bom-ref": "137-libnghttp2-14",
       "name": "libnghttp2-14",
-      "version": "1.59.0-1ubuntu0.4",
+      "version": "1.59.0-1ubuntu0.5",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -4725,13 +4799,14 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libnghttp2-14:1.59.0-1ubuntu0.4:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libnghttp2-14:1.59.0-1ubuntu0.5:*:*:*:*:*:*:*",
       "description": "library implementing HTTP/2 protocol (shared library)",
       "licenses": [
         {
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -4744,7 +4819,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libnghttp2-14@1.59.0-1ubuntu0.4?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libnghttp2-14@1.59.0-1ubuntu0.5?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -4772,6 +4847,7 @@
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -4820,7 +4896,7 @@
       "type": "library",
       "bom-ref": "140-libssh-4",
       "name": "libssh-4",
-      "version": "0.10.6-2ubuntu0.5",
+      "version": "0.10.6-2ubuntu0.6",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -4829,7 +4905,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libssh-4:0.10.6-2ubuntu0.5:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libssh-4:0.10.6-2ubuntu0.6:*:*:*:*:*:*:*",
       "description": "tiny C SSH library (OpenSSL flavor)",
       "copyright": "Copyright: *No copyright*",
       "externalReferences": [
@@ -4839,7 +4915,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libssh-4@0.10.6-2ubuntu0.5?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libssh-4@0.10.6-2ubuntu0.6?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -4867,6 +4943,7 @@
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -4967,6 +5044,7 @@
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -5007,6 +5085,7 @@
           "license": {
             "id": "LGPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.0-standalone.html",
+            "name": "GNU Library General Public License v2 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -5047,6 +5126,7 @@
           "license": {
             "id": "LGPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.0-standalone.html",
+            "name": "GNU Library General Public License v2 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -5087,6 +5167,7 @@
           "license": {
             "id": "LGPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.0-standalone.html",
+            "name": "GNU Library General Public License v2 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -5127,6 +5208,7 @@
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -5167,6 +5249,7 @@
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -5207,6 +5290,7 @@
           "license": {
             "id": "BSD-3-Clause",
             "url": "https://opensource.org/licenses/BSD-3-Clause",
+            "name": "BSD 3-Clause \"New\" or \"Revised\" License",
             "acknowledgement": "concluded"
           }
         }
@@ -5240,6 +5324,7 @@
           "license": {
             "id": "LGPL-3.0-or-later",
             "url": "https://www.gnu.org/licenses/lgpl-3.0-standalone.html",
+            "name": "GNU Lesser General Public License v3.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -5264,7 +5349,7 @@
       "type": "library",
       "bom-ref": "152-libsoup-3.0-common",
       "name": "libsoup-3.0-common",
-      "version": "3.4.4-5ubuntu0.10",
+      "version": "3.4.4-5ubuntu0.11",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -5273,13 +5358,14 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libsoup-3.0-common:3.4.4-5ubuntu0.10:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libsoup-3.0-common:3.4.4-5ubuntu0.11:*:*:*:*:*:*:*",
       "description": "HTTP library implementation in C -- Common files",
       "licenses": [
         {
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -5292,7 +5378,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libsoup-3.0-common@3.4.4-5ubuntu0.10?arch=all&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libsoup-3.0-common@3.4.4-5ubuntu0.11?arch=all&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -5304,7 +5390,7 @@
       "type": "library",
       "bom-ref": "153-libsqlite3-0",
       "name": "libsqlite3-0",
-      "version": "3.45.1-1ubuntu2.9",
+      "version": "3.45.1-1ubuntu2.12",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -5313,7 +5399,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libsqlite3-0:3.45.1-1ubuntu2.9:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libsqlite3-0:3.45.1-1ubuntu2.12:*:*:*:*:*:*:*",
       "description": "SQLite 3 shared library",
       "copyright": "Copyright: D. Richard Hipp <drh@hwaci.com>",
       "externalReferences": [
@@ -5323,7 +5409,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libsqlite3-0@3.45.1-1ubuntu2.9?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libsqlite3-0@3.45.1-1ubuntu2.12?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -5351,6 +5437,7 @@
           "license": {
             "id": "LGPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.0-standalone.html",
+            "name": "GNU Library General Public License v2 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -5391,6 +5478,7 @@
           "license": {
             "id": "LGPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.0-standalone.html",
+            "name": "GNU Library General Public License v2 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -5415,7 +5503,7 @@
       "type": "library",
       "bom-ref": "156-libgstreamer-gl1.0-0",
       "name": "libgstreamer-gl1.0-0",
-      "version": "1.24.2-1ubuntu0.5",
+      "version": "1.24.2-1ubuntu0.8",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -5424,13 +5512,14 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libgstreamer-gl1.0-0:1.24.2-1ubuntu0.5:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libgstreamer-gl1.0-0:1.24.2-1ubuntu0.8:*:*:*:*:*:*:*",
       "description": "GStreamer GL libraries",
       "licenses": [
         {
           "license": {
             "id": "LGPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.0-standalone.html",
+            "name": "GNU Library General Public License v2 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -5443,7 +5532,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libgstreamer-gl1.0-0@1.24.2-1ubuntu0.5?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libgstreamer-gl1.0-0@1.24.2-1ubuntu0.8?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -5471,6 +5560,7 @@
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -5511,6 +5601,7 @@
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -5535,7 +5626,7 @@
       "type": "library",
       "bom-ref": "159-libegl-mesa0",
       "name": "libegl-mesa0",
-      "version": "25.2.8-0ubuntu0.24.04.4",
+      "version": "25.2.8-0ubuntu0.24.04.5",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -5544,13 +5635,14 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libegl-mesa0:25.2.8-0ubuntu0.24.04.4:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libegl-mesa0:25.2.8-0ubuntu0.24.04.5:*:*:*:*:*:*:*",
       "description": "free implementation of the EGL API -- Mesa vendor library",
       "licenses": [
         {
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -5563,7 +5655,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libegl-mesa0@25.2.8-0ubuntu0.24.04.4?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libegl-mesa0@25.2.8-0ubuntu0.24.04.5?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -5575,7 +5667,7 @@
       "type": "library",
       "bom-ref": "160-libgbm1",
       "name": "libgbm1",
-      "version": "25.2.8-0ubuntu0.24.04.4",
+      "version": "25.2.8-0ubuntu0.24.04.5",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -5584,13 +5676,14 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libgbm1:25.2.8-0ubuntu0.24.04.4:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libgbm1:25.2.8-0ubuntu0.24.04.5:*:*:*:*:*:*:*",
       "description": "generic buffer management API -- runtime",
       "licenses": [
         {
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -5603,7 +5696,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libgbm1@25.2.8-0ubuntu0.24.04.4?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libgbm1@25.2.8-0ubuntu0.24.04.5?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -5615,7 +5708,7 @@
       "type": "library",
       "bom-ref": "161-mesa-libgallium",
       "name": "mesa-libgallium",
-      "version": "25.2.8-0ubuntu0.24.04.4",
+      "version": "25.2.8-0ubuntu0.24.04.5",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -5624,13 +5717,14 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:mesa-libgallium:25.2.8-0ubuntu0.24.04.4:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:mesa-libgallium:25.2.8-0ubuntu0.24.04.5:*:*:*:*:*:*:*",
       "description": "shared infrastructure for Mesa drivers",
       "licenses": [
         {
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -5643,7 +5737,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/mesa-libgallium@25.2.8-0ubuntu0.24.04.4?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/mesa-libgallium@25.2.8-0ubuntu0.24.04.5?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -5726,6 +5820,7 @@
           "license": {
             "id": "BSD-3-Clause",
             "url": "https://opensource.org/licenses/BSD-3-Clause",
+            "name": "BSD 3-Clause \"New\" or \"Revised\" License",
             "acknowledgement": "concluded"
           }
         }
@@ -5958,6 +6053,7 @@
           "license": {
             "id": "X11",
             "url": "http://www.xfree86.org/3.3.6/COPYRIGHT2.html#3",
+            "name": "X11 License",
             "acknowledgement": "concluded"
           }
         }
@@ -5998,6 +6094,7 @@
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -6038,6 +6135,7 @@
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -6062,7 +6160,7 @@
       "type": "library",
       "bom-ref": "176-libglx-mesa0",
       "name": "libglx-mesa0",
-      "version": "25.2.8-0ubuntu0.24.04.4",
+      "version": "25.2.8-0ubuntu0.24.04.5",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -6071,13 +6169,14 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libglx-mesa0:25.2.8-0ubuntu0.24.04.4:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libglx-mesa0:25.2.8-0ubuntu0.24.04.5:*:*:*:*:*:*:*",
       "description": "free implementation of the OpenGL API -- GLX vendor library",
       "licenses": [
         {
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -6090,7 +6189,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libglx-mesa0@25.2.8-0ubuntu0.24.04.4?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libglx-mesa0@25.2.8-0ubuntu0.24.04.5?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -6144,7 +6243,7 @@
       "type": "library",
       "bom-ref": "179-libgl1-mesa-dri",
       "name": "libgl1-mesa-dri",
-      "version": "25.2.8-0ubuntu0.24.04.4",
+      "version": "25.2.8-0ubuntu0.24.04.5",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -6153,13 +6252,14 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libgl1-mesa-dri:25.2.8-0ubuntu0.24.04.4:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libgl1-mesa-dri:25.2.8-0ubuntu0.24.04.5:*:*:*:*:*:*:*",
       "description": "free implementation of the OpenGL API -- DRI modules",
       "licenses": [
         {
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -6172,7 +6272,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libgl1-mesa-dri@25.2.8-0ubuntu0.24.04.4?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libgl1-mesa-dri@25.2.8-0ubuntu0.24.04.5?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -6200,6 +6300,7 @@
           "license": {
             "id": "Apache-2.0",
             "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "name": "Apache License 2.0",
             "acknowledgement": "concluded"
           }
         }
@@ -6240,6 +6341,7 @@
           "license": {
             "id": "X11",
             "url": "http://www.xfree86.org/3.3.6/COPYRIGHT2.html#3",
+            "name": "X11 License",
             "acknowledgement": "concluded"
           }
         }
@@ -6280,6 +6382,7 @@
           "license": {
             "id": "X11",
             "url": "http://www.xfree86.org/3.3.6/COPYRIGHT2.html#3",
+            "name": "X11 License",
             "acknowledgement": "concluded"
           }
         }
@@ -6345,6 +6448,7 @@
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -6385,6 +6489,7 @@
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -6425,6 +6530,7 @@
           "license": {
             "id": "LGPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.0-standalone.html",
+            "name": "GNU Library General Public License v2 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -6465,6 +6571,7 @@
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -6505,6 +6612,7 @@
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -6642,6 +6750,7 @@
           "license": {
             "id": "BSD-2-Clause",
             "url": "https://opensource.org/licenses/BSD-2-Clause",
+            "name": "BSD 2-Clause \"Simplified\" License",
             "acknowledgement": "concluded"
           }
         }
@@ -6682,6 +6791,7 @@
           "license": {
             "id": "ISC",
             "url": "https://www.isc.org/licenses/",
+            "name": "ISC License",
             "acknowledgement": "concluded"
           }
         }
@@ -6722,6 +6832,7 @@
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -6746,7 +6857,7 @@
       "type": "library",
       "bom-ref": "196-libharfbuzz0b",
       "name": "libharfbuzz0b",
-      "version": "8.3.0-2build2",
+      "version": "8.3.0-2ubuntu0.1",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -6755,13 +6866,14 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libharfbuzz0b:8.3.0-2build2:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libharfbuzz0b:8.3.0-2ubuntu0.1:*:*:*:*:*:*:*",
       "description": "OpenType text shaping engine (shared library)",
       "licenses": [
         {
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -6774,7 +6886,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libharfbuzz0b@8.3.0-2build2?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libharfbuzz0b@8.3.0-2ubuntu0.1?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -6839,6 +6951,7 @@
           "license": {
             "id": "Zlib",
             "url": "http://www.zlib.net/zlib_license.html",
+            "name": "zlib License",
             "acknowledgement": "concluded"
           }
         }
@@ -6879,6 +6992,7 @@
           "license": {
             "id": "BSD-3-Clause",
             "url": "https://opensource.org/licenses/BSD-3-Clause",
+            "name": "BSD 3-Clause \"New\" or \"Revised\" License",
             "acknowledgement": "concluded"
           }
         }
@@ -6919,6 +7033,7 @@
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -6959,6 +7074,7 @@
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -7049,6 +7165,7 @@
           "license": {
             "id": "GPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+            "name": "GNU General Public License v2.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -7089,6 +7206,7 @@
           "license": {
             "id": "LGPL-3.0-or-later",
             "url": "https://www.gnu.org/licenses/lgpl-3.0-standalone.html",
+            "name": "GNU Lesser General Public License v3.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -7129,6 +7247,7 @@
           "license": {
             "id": "LGPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.0-standalone.html",
+            "name": "GNU Library General Public License v2 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -7169,6 +7288,7 @@
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -7209,6 +7329,7 @@
           "license": {
             "id": "GPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+            "name": "GNU General Public License v2.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -7249,6 +7370,7 @@
           "license": {
             "id": "GPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+            "name": "GNU General Public License v2.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -7289,6 +7411,7 @@
           "license": {
             "id": "GPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+            "name": "GNU General Public License v2.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -7338,7 +7461,7 @@
       "type": "library",
       "bom-ref": "212-libasound2t64",
       "name": "libasound2t64",
-      "version": "1.2.11-1ubuntu0.3",
+      "version": "1.2.11-1ubuntu0.6",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -7347,7 +7470,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libasound2t64:1.2.11-1ubuntu0.3:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libasound2t64:1.2.11-1ubuntu0.6:*:*:*:*:*:*:*",
       "description": "shared library for ALSA applications",
       "copyright": "Copyright: 1998-2024 Jarsolav Kysela <perex@suse.cz> and others",
       "externalReferences": [
@@ -7357,7 +7480,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libasound2t64@1.2.11-1ubuntu0.3?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libasound2t64@1.2.11-1ubuntu0.6?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -7369,7 +7492,7 @@
       "type": "library",
       "bom-ref": "213-libasound2-data",
       "name": "libasound2-data",
-      "version": "1.2.11-1ubuntu0.3",
+      "version": "1.2.11-1ubuntu0.6",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -7378,7 +7501,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libasound2-data:1.2.11-1ubuntu0.3:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libasound2-data:1.2.11-1ubuntu0.6:*:*:*:*:*:*:*",
       "description": "Configuration files and profiles for ALSA drivers",
       "copyright": "Copyright: 1998-2024 Jarsolav Kysela <perex@suse.cz> and others",
       "externalReferences": [
@@ -7388,7 +7511,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libasound2-data@1.2.11-1ubuntu0.3?arch=all&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libasound2-data@1.2.11-1ubuntu0.6?arch=all&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -7416,6 +7539,7 @@
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -7480,6 +7604,7 @@
           "license": {
             "id": "LGPL-2.1-only",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 only",
             "acknowledgement": "concluded"
           }
         }
@@ -7520,6 +7645,7 @@
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -7560,6 +7686,7 @@
           "license": {
             "id": "BSD-2-Clause",
             "url": "https://opensource.org/licenses/BSD-2-Clause",
+            "name": "BSD 2-Clause \"Simplified\" License",
             "acknowledgement": "concluded"
           }
         }
@@ -7674,6 +7801,7 @@
           "license": {
             "id": "BSD-3-Clause",
             "url": "https://opensource.org/licenses/BSD-3-Clause",
+            "name": "BSD 3-Clause \"New\" or \"Revised\" License",
             "acknowledgement": "concluded"
           }
         }
@@ -7714,6 +7842,7 @@
           "license": {
             "id": "GPL-3.0-or-later",
             "url": "https://www.gnu.org/licenses/gpl-3.0-standalone.html",
+            "name": "GNU General Public License v3.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -7754,6 +7883,7 @@
           "license": {
             "id": "GPL-3.0-or-later",
             "url": "https://www.gnu.org/licenses/gpl-3.0-standalone.html",
+            "name": "GNU General Public License v3.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -7825,6 +7955,7 @@
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -7873,7 +8004,7 @@
       "type": "library",
       "bom-ref": "227-libxi6",
       "name": "libxi6",
-      "version": "2:1.8.1-1build1",
+      "version": "2:1.8.1-1ubuntu0.2",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -7882,7 +8013,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libxi6:2\\:1.8.1-1build1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libxi6:2\\:1.8.1-1ubuntu0.2:*:*:*:*:*:*:*",
       "description": "X11 Input extension library",
       "externalReferences": [
         {
@@ -7891,7 +8022,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libxi6@2:1.8.1-1build1?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/libxi6@2:1.8.1-1ubuntu0.2?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
@@ -7947,6 +8078,7 @@
           "license": {
             "id": "GPL-2.0-only",
             "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+            "name": "GNU General Public License v2.0 only",
             "acknowledgement": "concluded"
           }
         }
@@ -7987,6 +8119,7 @@
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -8027,6 +8160,7 @@
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -8067,6 +8201,7 @@
           "license": {
             "id": "TU-Berlin-2.0",
             "url": "https://github.com/CorsixTH/deps/blob/fd339a9f526d1d9c9f01ccf39e438a015da50035/licences/libgsm.txt",
+            "name": "Technische Universitaet Berlin License 2.0",
             "acknowledgement": "concluded"
           }
         }
@@ -8205,6 +8340,7 @@
           "license": {
             "id": "GPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+            "name": "GNU General Public License v2.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -8238,6 +8374,7 @@
           "license": {
             "id": "CC-BY-SA-3.0",
             "url": "https://creativecommons.org/licenses/by-sa/3.0/legalcode",
+            "name": "Creative Commons Attribution Share Alike 3.0 Unported",
             "acknowledgement": "concluded"
           }
         }
@@ -8295,6 +8432,7 @@
           "license": {
             "id": "LGPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.0-standalone.html",
+            "name": "GNU Library General Public License v2 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -8335,6 +8473,7 @@
           "license": {
             "id": "LGPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.0-standalone.html",
+            "name": "GNU Library General Public License v2 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -8375,6 +8514,7 @@
           "license": {
             "id": "LGPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.0-standalone.html",
+            "name": "GNU Library General Public License v2 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -8415,6 +8555,7 @@
           "license": {
             "id": "LGPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.0-standalone.html",
+            "name": "GNU Library General Public License v2 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -8455,6 +8596,7 @@
           "license": {
             "id": "GPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+            "name": "GNU General Public License v2.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -8495,6 +8637,7 @@
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -8519,7 +8662,7 @@
       "type": "library",
       "bom-ref": "246-libcups2t64",
       "name": "libcups2t64",
-      "version": "2.4.7-1.2ubuntu7.14",
+      "version": "2.4.7-1.2ubuntu7.17",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -8528,7 +8671,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libcups2t64:2.4.7-1.2ubuntu7.14:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libcups2t64:2.4.7-1.2ubuntu7.17:*:*:*:*:*:*:*",
       "description": "Common UNIX Printing System(tm) - Core library",
       "copyright": "Copyright: 2020-2021 by Michael R Sweet",
       "externalReferences": [
@@ -8538,7 +8681,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libcups2t64@2.4.7-1.2ubuntu7.14?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libcups2t64@2.4.7-1.2ubuntu7.17?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -8638,6 +8781,7 @@
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -8740,6 +8884,7 @@
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -8780,6 +8925,7 @@
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -8820,6 +8966,7 @@
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -9036,6 +9183,7 @@
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -9076,6 +9224,7 @@
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -9116,6 +9265,7 @@
           "license": {
             "id": "Apache-2.0",
             "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "name": "Apache License 2.0",
             "acknowledgement": "concluded"
           }
         }
@@ -9156,6 +9306,7 @@
           "license": {
             "id": "Apache-2.0",
             "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "name": "Apache License 2.0",
             "acknowledgement": "concluded"
           }
         }
@@ -9196,6 +9347,7 @@
           "license": {
             "id": "ISC",
             "url": "https://www.isc.org/licenses/",
+            "name": "ISC License",
             "acknowledgement": "concluded"
           }
         }
@@ -9236,6 +9388,7 @@
           "license": {
             "id": "ISC",
             "url": "https://www.isc.org/licenses/",
+            "name": "ISC License",
             "acknowledgement": "concluded"
           }
         }
@@ -9276,6 +9429,7 @@
           "license": {
             "id": "ISC",
             "url": "https://www.isc.org/licenses/",
+            "name": "ISC License",
             "acknowledgement": "concluded"
           }
         }
@@ -9316,6 +9470,7 @@
           "license": {
             "id": "ISC",
             "url": "https://www.isc.org/licenses/",
+            "name": "ISC License",
             "acknowledgement": "concluded"
           }
         }
@@ -9356,6 +9511,7 @@
           "license": {
             "id": "ISC",
             "url": "https://www.isc.org/licenses/",
+            "name": "ISC License",
             "acknowledgement": "concluded"
           }
         }
@@ -9396,6 +9552,7 @@
           "license": {
             "id": "GPL-2.0-only",
             "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+            "name": "GNU General Public License v2.0 only",
             "acknowledgement": "concluded"
           }
         }
@@ -9436,6 +9593,7 @@
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -9501,6 +9659,7 @@
           "license": {
             "id": "ISC",
             "url": "https://www.isc.org/licenses/",
+            "name": "ISC License",
             "acknowledgement": "concluded"
           }
         }
@@ -9541,6 +9700,7 @@
           "license": {
             "id": "LGPL-3.0-or-later",
             "url": "https://www.gnu.org/licenses/lgpl-3.0-standalone.html",
+            "name": "GNU Lesser General Public License v3.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -9600,6 +9760,16 @@
       },
       "cpe": "cpe:2.3:a:ubuntu_developers:libmodplug1:1\\:0.8.9.0-3build1:*:*:*:*:*:*:*",
       "description": "shared libraries for mod music based on ModPlug",
+      "licenses": [
+        {
+          "license": {
+            "id": "CC0-1.0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+            "name": "Creative Commons Zero v1.0 Universal",
+            "acknowledgement": "concluded"
+          }
+        }
+      ],
       "externalReferences": [
         {
           "url": "http://modplug-xmms.sourceforge.net/",
@@ -9611,7 +9781,7 @@
       "properties": [
         {
           "name": "License Comments",
-          "value": "libmodplug1 declares Public Domain which is not currently a valid SPDX License identifier or expression."
+          "value": "This information was automatically extracted from the package. libmodplug1 declares Public Domain which is not currently a valid SPDX License identifier or expression."
         }
       ]
     },
@@ -9708,6 +9878,7 @@
           "license": {
             "id": "GPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+            "name": "GNU General Public License v2.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -9748,6 +9919,7 @@
           "license": {
             "id": "LGPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.0-standalone.html",
+            "name": "GNU Library General Public License v2 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -9788,6 +9960,7 @@
           "license": {
             "id": "LGPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.0-standalone.html",
+            "name": "GNU Library General Public License v2 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -9828,6 +10001,7 @@
           "license": {
             "id": "ISC",
             "url": "https://www.isc.org/licenses/",
+            "name": "ISC License",
             "acknowledgement": "concluded"
           }
         }
@@ -9899,6 +10073,7 @@
           "license": {
             "id": "BSD-2-Clause",
             "url": "https://opensource.org/licenses/BSD-2-Clause",
+            "name": "BSD 2-Clause \"Simplified\" License",
             "acknowledgement": "concluded"
           }
         }
@@ -9923,7 +10098,7 @@
       "type": "library",
       "bom-ref": "287-libopenjp2-7",
       "name": "libopenjp2-7",
-      "version": "2.5.0-2ubuntu0.5",
+      "version": "2.5.0-2ubuntu0.6",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -9932,13 +10107,14 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libopenjp2-7:2.5.0-2ubuntu0.5:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libopenjp2-7:2.5.0-2ubuntu0.6:*:*:*:*:*:*:*",
       "description": "JPEG 2000 image compression/decompression library",
       "licenses": [
         {
           "license": {
             "id": "BSD-2-Clause",
             "url": "https://opensource.org/licenses/BSD-2-Clause",
+            "name": "BSD 2-Clause \"Simplified\" License",
             "acknowledgement": "concluded"
           }
         }
@@ -9951,7 +10127,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libopenjp2-7@2.5.0-2ubuntu0.5?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libopenjp2-7@2.5.0-2ubuntu0.6?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -9979,6 +10155,7 @@
           "license": {
             "id": "BSD-3-Clause",
             "url": "https://opensource.org/licenses/BSD-3-Clause",
+            "name": "BSD 3-Clause \"New\" or \"Revised\" License",
             "acknowledgement": "concluded"
           }
         }
@@ -10019,6 +10196,7 @@
           "license": {
             "id": "BSD-3-Clause",
             "url": "https://opensource.org/licenses/BSD-3-Clause",
+            "name": "BSD 3-Clause \"New\" or \"Revised\" License",
             "acknowledgement": "concluded"
           }
         }
@@ -10059,6 +10237,7 @@
           "license": {
             "id": "Apache-2.0",
             "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "name": "Apache License 2.0",
             "acknowledgement": "concluded"
           }
         }
@@ -10099,6 +10278,7 @@
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -10139,6 +10319,7 @@
           "license": {
             "id": "LGPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.0-standalone.html",
+            "name": "GNU Library General Public License v2 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -10179,6 +10360,7 @@
           "license": {
             "id": "GPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+            "name": "GNU General Public License v2.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -10219,6 +10401,7 @@
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -10283,6 +10466,7 @@
           "license": {
             "id": "MPL-2.0",
             "url": "https://www.mozilla.org/MPL/2.0/",
+            "name": "Mozilla Public License 2.0",
             "acknowledgement": "concluded"
           }
         }
@@ -10354,6 +10538,7 @@
           "license": {
             "id": "MPL-2.0",
             "url": "https://www.mozilla.org/MPL/2.0/",
+            "name": "Mozilla Public License 2.0",
             "acknowledgement": "concluded"
           }
         }
@@ -10394,6 +10579,7 @@
           "license": {
             "id": "MPL-2.0",
             "url": "https://www.mozilla.org/MPL/2.0/",
+            "name": "Mozilla Public License 2.0",
             "acknowledgement": "concluded"
           }
         }
@@ -10434,6 +10620,7 @@
           "license": {
             "id": "BSD-3-Clause-Clear",
             "url": "http://labs.metacarta.com/license-explanation.html#license",
+            "name": "BSD 3-Clause Clear License",
             "acknowledgement": "concluded"
           }
         }
@@ -10474,6 +10661,7 @@
           "license": {
             "id": "Apache-2.0",
             "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "name": "Apache License 2.0",
             "acknowledgement": "concluded"
           }
         }
@@ -10514,6 +10702,7 @@
           "license": {
             "id": "Apache-2.0",
             "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "name": "Apache License 2.0",
             "acknowledgement": "concluded"
           }
         }
@@ -10554,6 +10743,7 @@
           "license": {
             "id": "BSD-3-Clause",
             "url": "https://opensource.org/licenses/BSD-3-Clause",
+            "name": "BSD 3-Clause \"New\" or \"Revised\" License",
             "acknowledgement": "concluded"
           }
         }
@@ -10594,6 +10784,7 @@
           "license": {
             "id": "LGPL-3.0-or-later",
             "url": "https://www.gnu.org/licenses/lgpl-3.0-standalone.html",
+            "name": "GNU Lesser General Public License v3.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -10634,6 +10825,7 @@
           "license": {
             "id": "GPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+            "name": "GNU General Public License v2.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -10722,6 +10914,7 @@
           "license": {
             "id": "GPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+            "name": "GNU General Public License v2.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -10762,6 +10955,7 @@
           "license": {
             "id": "GPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+            "name": "GNU General Public License v2.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -10802,6 +10996,7 @@
           "license": {
             "id": "Apache-2.0",
             "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "name": "Apache License 2.0",
             "acknowledgement": "concluded"
           }
         }
@@ -10842,6 +11037,7 @@
           "license": {
             "id": "BSD-2-Clause",
             "url": "https://opensource.org/licenses/BSD-2-Clause",
+            "name": "BSD 2-Clause \"Simplified\" License",
             "acknowledgement": "concluded"
           }
         }
@@ -10988,6 +11184,7 @@
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -11150,7 +11347,7 @@
       "type": "library",
       "bom-ref": "324-binutils-aarch64-linux-gnu",
       "name": "binutils-aarch64-linux-gnu",
-      "version": "2.42-4ubuntu2.10",
+      "version": "2.42-4ubuntu2.11",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -11159,7 +11356,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:binutils-aarch64-linux-gnu:2.42-4ubuntu2.10:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:binutils-aarch64-linux-gnu:2.42-4ubuntu2.11:*:*:*:*:*:*:*",
       "description": "GNU binary utilities, for aarch64-linux-gnu target",
       "externalReferences": [
         {
@@ -11168,13 +11365,13 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/binutils-aarch64-linux-gnu@2.42-4ubuntu2.10?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/binutils-aarch64-linux-gnu@2.42-4ubuntu2.11?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
       "bom-ref": "325-binutils-common",
       "name": "binutils-common",
-      "version": "2.42-4ubuntu2.10",
+      "version": "2.42-4ubuntu2.11",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -11183,7 +11380,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:binutils-common:2.42-4ubuntu2.10:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:binutils-common:2.42-4ubuntu2.11:*:*:*:*:*:*:*",
       "description": "Common files for the GNU assembler, linker and binary utilities",
       "externalReferences": [
         {
@@ -11192,13 +11389,13 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/binutils-common@2.42-4ubuntu2.10?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/binutils-common@2.42-4ubuntu2.11?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
       "bom-ref": "326-libbinutils",
       "name": "libbinutils",
-      "version": "2.42-4ubuntu2.10",
+      "version": "2.42-4ubuntu2.11",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -11207,7 +11404,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libbinutils:2.42-4ubuntu2.10:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libbinutils:2.42-4ubuntu2.11:*:*:*:*:*:*:*",
       "description": "GNU binary utilities (private shared library)",
       "externalReferences": [
         {
@@ -11216,13 +11413,13 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libbinutils@2.42-4ubuntu2.10?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/libbinutils@2.42-4ubuntu2.11?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
       "bom-ref": "327-libsframe1",
       "name": "libsframe1",
-      "version": "2.42-4ubuntu2.10",
+      "version": "2.42-4ubuntu2.11",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -11231,7 +11428,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libsframe1:2.42-4ubuntu2.10:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libsframe1:2.42-4ubuntu2.11:*:*:*:*:*:*:*",
       "description": "Library to handle the SFrame format (runtime library)",
       "externalReferences": [
         {
@@ -11240,13 +11437,13 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libsframe1@2.42-4ubuntu2.10?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/libsframe1@2.42-4ubuntu2.11?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
       "bom-ref": "328-libctf-nobfd0",
       "name": "libctf-nobfd0",
-      "version": "2.42-4ubuntu2.10",
+      "version": "2.42-4ubuntu2.11",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -11255,7 +11452,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libctf-nobfd0:2.42-4ubuntu2.10:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libctf-nobfd0:2.42-4ubuntu2.11:*:*:*:*:*:*:*",
       "description": "Compact C Type Format library (runtime, no BFD dependency)",
       "externalReferences": [
         {
@@ -11264,13 +11461,13 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libctf-nobfd0@2.42-4ubuntu2.10?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/libctf-nobfd0@2.42-4ubuntu2.11?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
       "bom-ref": "329-libctf0",
       "name": "libctf0",
-      "version": "2.42-4ubuntu2.10",
+      "version": "2.42-4ubuntu2.11",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -11279,7 +11476,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libctf0:2.42-4ubuntu2.10:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libctf0:2.42-4ubuntu2.11:*:*:*:*:*:*:*",
       "description": "Compact C Type Format library (runtime, BFD dependency)",
       "externalReferences": [
         {
@@ -11288,13 +11485,13 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libctf0@2.42-4ubuntu2.10?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/libctf0@2.42-4ubuntu2.11?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
       "bom-ref": "330-libgprofng0",
       "name": "libgprofng0",
-      "version": "2.42-4ubuntu2.10",
+      "version": "2.42-4ubuntu2.11",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -11303,7 +11500,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libgprofng0:2.42-4ubuntu2.10:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libgprofng0:2.42-4ubuntu2.11:*:*:*:*:*:*:*",
       "description": "GNU Next Generation profiler (runtime library)",
       "externalReferences": [
         {
@@ -11312,7 +11509,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libgprofng0@2.42-4ubuntu2.10?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/libgprofng0@2.42-4ubuntu2.11?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
@@ -11334,6 +11531,7 @@
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -11550,7 +11748,7 @@
       "type": "library",
       "bom-ref": "340-binutils",
       "name": "binutils",
-      "version": "2.42-4ubuntu2.10",
+      "version": "2.42-4ubuntu2.11",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -11559,7 +11757,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:binutils:2.42-4ubuntu2.10:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:binutils:2.42-4ubuntu2.11:*:*:*:*:*:*:*",
       "description": "GNU assembler, linker and binary utilities",
       "externalReferences": [
         {
@@ -11568,7 +11766,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/binutils@2.42-4ubuntu2.10?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/binutils@2.42-4ubuntu2.11?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
@@ -11607,6 +11805,7 @@
           "license": {
             "id": "GPL-3.0-or-later",
             "url": "https://www.gnu.org/licenses/gpl-3.0-standalone.html",
+            "name": "GNU General Public License v3.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -11647,6 +11846,7 @@
           "license": {
             "id": "GPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+            "name": "GNU General Public License v2.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -11687,6 +11887,7 @@
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -11720,6 +11921,7 @@
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -11753,6 +11955,7 @@
           "license": {
             "id": "GPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+            "name": "GNU General Public License v2.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -11777,7 +11980,7 @@
       "type": "library",
       "bom-ref": "347-perl",
       "name": "perl",
-      "version": "5.38.2-3.2ubuntu0.6",
+      "version": "5.38.2-3.2ubuntu0.7",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -11786,7 +11989,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:perl:5.38.2-3.2ubuntu0.6:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:perl:5.38.2-3.2ubuntu0.7:*:*:*:*:*:*:*",
       "description": "Larry Wall's Practical Extraction and Report Language",
       "licenses": [
         {
@@ -11802,7 +12005,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/perl@5.38.2-3.2ubuntu0.6?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/perl@5.38.2-3.2ubuntu0.7?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -11814,7 +12017,7 @@
       "type": "library",
       "bom-ref": "348-perl-base",
       "name": "perl-base",
-      "version": "5.38.2-3.2ubuntu0.6",
+      "version": "5.38.2-3.2ubuntu0.7",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -11823,7 +12026,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:perl-base:5.38.2-3.2ubuntu0.6:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:perl-base:5.38.2-3.2ubuntu0.7:*:*:*:*:*:*:*",
       "description": "minimal Perl system",
       "licenses": [
         {
@@ -11839,7 +12042,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/perl-base@5.38.2-3.2ubuntu0.6?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/perl-base@5.38.2-3.2ubuntu0.7?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -11851,7 +12054,7 @@
       "type": "library",
       "bom-ref": "349-perl-modules-5.38",
       "name": "perl-modules-5.38",
-      "version": "5.38.2-3.2ubuntu0.6",
+      "version": "5.38.2-3.2ubuntu0.7",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -11860,7 +12063,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:perl-modules-5.38:5.38.2-3.2ubuntu0.6:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:perl-modules-5.38:5.38.2-3.2ubuntu0.7:*:*:*:*:*:*:*",
       "description": "Core Perl modules",
       "licenses": [
         {
@@ -11876,7 +12079,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/perl-modules-5.38@5.38.2-3.2ubuntu0.6?arch=all&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/perl-modules-5.38@5.38.2-3.2ubuntu0.7?arch=all&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -11888,7 +12091,7 @@
       "type": "library",
       "bom-ref": "350-libperl5.38t64",
       "name": "libperl5.38t64",
-      "version": "5.38.2-3.2ubuntu0.6",
+      "version": "5.38.2-3.2ubuntu0.7",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -11897,7 +12100,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libperl5.38t64:5.38.2-3.2ubuntu0.6:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libperl5.38t64:5.38.2-3.2ubuntu0.7:*:*:*:*:*:*:*",
       "description": "shared Perl library",
       "licenses": [
         {
@@ -11913,7 +12116,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libperl5.38t64@5.38.2-3.2ubuntu0.6?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libperl5.38t64@5.38.2-3.2ubuntu0.7?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -11958,6 +12161,7 @@
           "license": {
             "id": "GPL-3.0-or-later",
             "url": "https://www.gnu.org/licenses/gpl-3.0-standalone.html",
+            "name": "GNU General Public License v3.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -11998,6 +12202,7 @@
           "license": {
             "id": "GPL-3.0-or-later",
             "url": "https://www.gnu.org/licenses/gpl-3.0-standalone.html",
+            "name": "GNU General Public License v3.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -12038,6 +12243,7 @@
           "license": {
             "id": "GPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+            "name": "GNU General Public License v2.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -12078,6 +12284,7 @@
           "license": {
             "id": "GPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+            "name": "GNU General Public License v2.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -12118,6 +12325,7 @@
           "license": {
             "id": "GPL-3.0-or-later",
             "url": "https://www.gnu.org/licenses/gpl-3.0-standalone.html",
+            "name": "GNU General Public License v3.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -12204,7 +12412,7 @@
       "type": "library",
       "bom-ref": "359-patch",
       "name": "patch",
-      "version": "2.7.6-7build3",
+      "version": "2.7.6-7ubuntu0.24.04.1",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -12213,7 +12421,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:patch:2.7.6-7build3:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:patch:2.7.6-7ubuntu0.24.04.1:*:*:*:*:*:*:*",
       "description": "Apply a diff file to an original",
       "copyright": "Copyright: Copyright (C) 1984, 1985, 1986, 1987, 1988 Larry Wall",
       "externalReferences": [
@@ -12223,7 +12431,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/patch@2.7.6-7build3?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/patch@2.7.6-7ubuntu0.24.04.1?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
@@ -12245,6 +12453,7 @@
           "license": {
             "id": "GPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+            "name": "GNU General Public License v2.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -12278,6 +12487,7 @@
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -12318,6 +12528,7 @@
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -12358,6 +12569,7 @@
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -12398,6 +12610,7 @@
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -12438,6 +12651,7 @@
           "license": {
             "id": "BSD-2-Clause",
             "url": "https://opensource.org/licenses/BSD-2-Clause",
+            "name": "BSD 2-Clause \"Simplified\" License",
             "acknowledgement": "concluded"
           }
         }
@@ -12478,6 +12692,7 @@
           "license": {
             "id": "LGPL-2.1-only",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 only",
             "acknowledgement": "concluded"
           }
         }
@@ -12518,6 +12733,7 @@
           "license": {
             "id": "BSD-2-Clause",
             "url": "https://opensource.org/licenses/BSD-2-Clause",
+            "name": "BSD 2-Clause \"Simplified\" License",
             "acknowledgement": "concluded"
           }
         }
@@ -12589,6 +12805,7 @@
           "license": {
             "id": "Apache-2.0",
             "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "name": "Apache License 2.0",
             "acknowledgement": "concluded"
           }
         }
@@ -12629,6 +12846,7 @@
           "license": {
             "id": "BSD-2-Clause",
             "url": "https://opensource.org/licenses/BSD-2-Clause",
+            "name": "BSD 2-Clause \"Simplified\" License",
             "acknowledgement": "concluded"
           }
         }
@@ -12669,6 +12887,7 @@
           "license": {
             "id": "LGPL-2.0-only",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.0-standalone.html",
+            "name": "GNU Library General Public License v2 only",
             "acknowledgement": "concluded"
           }
         }
@@ -12709,6 +12928,7 @@
           "license": {
             "id": "BSD-3-Clause",
             "url": "https://opensource.org/licenses/BSD-3-Clause",
+            "name": "BSD 3-Clause \"New\" or \"Revised\" License",
             "acknowledgement": "concluded"
           }
         }
@@ -12749,6 +12969,7 @@
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -12789,6 +13010,7 @@
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -12829,6 +13051,7 @@
           "license": {
             "id": "GPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+            "name": "GNU General Public License v2.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -12869,6 +13092,7 @@
           "license": {
             "id": "GPL-2.0-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+            "name": "GNU General Public License v2.0 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -12909,6 +13133,7 @@
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -12949,6 +13174,7 @@
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -12989,6 +13215,7 @@
           "license": {
             "id": "LGPL-2.1-or-later",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 or later",
             "acknowledgement": "concluded"
           }
         }
@@ -13029,6 +13256,7 @@
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -13069,6 +13297,7 @@
           "license": {
             "id": "BSD-2-Clause",
             "url": "https://opensource.org/licenses/BSD-2-Clause",
+            "name": "BSD 2-Clause \"Simplified\" License",
             "acknowledgement": "concluded"
           }
         }
@@ -13109,6 +13338,7 @@
           "license": {
             "id": "MIT",
             "url": "https://opensource.org/license/mit/",
+            "name": "MIT License",
             "acknowledgement": "concluded"
           }
         }
@@ -13170,7 +13400,7 @@
       "type": "library",
       "bom-ref": "384-libssh-gcrypt-4",
       "name": "libssh-gcrypt-4",
-      "version": "0.10.6-2ubuntu0.5",
+      "version": "0.10.6-2ubuntu0.6",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -13179,7 +13409,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libssh-gcrypt-4:0.10.6-2ubuntu0.5:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libssh-gcrypt-4:0.10.6-2ubuntu0.6:*:*:*:*:*:*:*",
       "description": "tiny C SSH library (gcrypt flavor)",
       "copyright": "Copyright: *No copyright*",
       "externalReferences": [
@@ -13189,7 +13419,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libssh-gcrypt-4@0.10.6-2ubuntu0.5?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libssh-gcrypt-4@0.10.6-2ubuntu0.6?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -13217,6 +13447,7 @@
           "license": {
             "id": "MPL-2.0",
             "url": "https://www.mozilla.org/MPL/2.0/",
+            "name": "Mozilla Public License 2.0",
             "acknowledgement": "concluded"
           }
         }
@@ -13288,6 +13519,7 @@
           "license": {
             "id": "LGPL-2.1-only",
             "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+            "name": "GNU Lesser General Public License v2.1 only",
             "acknowledgement": "concluded"
           }
         }
@@ -13328,6 +13560,7 @@
           "license": {
             "id": "ISC",
             "url": "https://www.isc.org/licenses/",
+            "name": "ISC License",
             "acknowledgement": "concluded"
           }
         }
@@ -13405,6 +13638,7 @@
           "license": {
             "id": "BSD-3-Clause",
             "url": "https://opensource.org/licenses/BSD-3-Clause",
+            "name": "BSD 3-Clause \"New\" or \"Revised\" License",
             "acknowledgement": "concluded"
           }
         }
@@ -13445,6 +13679,7 @@
           "license": {
             "id": "BSD-3-Clause",
             "url": "https://opensource.org/licenses/BSD-3-Clause",
+            "name": "BSD 3-Clause \"New\" or \"Revised\" License",
             "acknowledgement": "concluded"
           }
         }
@@ -13509,6 +13744,7 @@
           "license": {
             "id": "Apache-2.0",
             "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "name": "Apache License 2.0",
             "acknowledgement": "concluded"
           }
         }
@@ -13549,6 +13785,7 @@
           "license": {
             "id": "Apache-2.0",
             "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "name": "Apache License 2.0",
             "acknowledgement": "concluded"
           }
         }
@@ -13589,6 +13826,7 @@
           "license": {
             "id": "Apache-2.0",
             "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "name": "Apache License 2.0",
             "acknowledgement": "concluded"
           }
         }
