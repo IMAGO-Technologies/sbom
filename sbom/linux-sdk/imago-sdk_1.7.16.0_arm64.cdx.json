@@ -1,0 +1,774 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.7",
+  "serialNumber": "urn:uuid:d163814d-5b28-4780-a598-8846aced6164",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-15T15:19:26.303340+00:00",
+    "manufacturer": {
+      "contact": [
+        {
+          "email": "info@imago-technologies.com"
+        }
+      ]
+    },
+    "supplier": {
+      "name": "IMAGO Technologies GmbH",
+      "url": [
+        "https://imago-technologies.com"
+      ],
+      "contact": [
+        {
+          "email": "info@imago-technologies.com"
+        }
+      ]
+    },
+    "component": {
+      "type": "library",
+      "bom-ref": "CDXRef-DOCUMENT",
+      "manufacturer": {
+        "contact": [
+          {
+            "email": "info@imago-technologies.com"
+          }
+        ]
+      },
+      "group": "imago",
+      "name": "imago-sdk",
+      "version": "1.7.16.0",
+      "description": "Linux SDK for the IMAGO VisionBox, VisionCam and VisionSensor",
+      "purl": "pkg:deb/imago/imago-sdk@1.7.16.0?arch=arm64",
+      "licenses": [
+        {
+          "expression": "BSD-2-Clause AND GPL-2.0-only",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "imago-sdk_1.7.16.0_arm64.deb"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "non-executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "structured"
+        }
+      ],
+      "externalReferences": [
+        {
+          "url": "imago-sdk_1.7.16.0_arm64.deb",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "474c7694d9e4bf9f481a7d27357fe12ad43877737a3228f216fce774938ce32ccf344a98e76a83fdced3cc6d83fe7f94db676f71f586e1b9c55fb4887ec5dba4"
+            }
+          ]
+        }
+      ],
+      "components": [
+        {
+          "type": "library",
+          "bom-ref": "whl-fg-c678d2",
+          "name": "fg-1.7.4.0-cp310-cp310-linux_aarch64.whl",
+          "version": "1.7.4.0",
+          "licenses": [
+            {
+              "expression": "BSD-2-Clause",
+              "acknowledgement": "declared"
+            }
+          ],
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "c3f20e2e6f589720eb332d150d5f8f09998c1352b996cde04ed56e892526888b8879dc0eb3bf91de72da00ded508999d1393813a2fcb50e79c49f84b927aa0a6"
+            }
+          ],
+          "description": "Python bindings for the FG Camera Library."
+        },
+        {
+          "type": "library",
+          "bom-ref": "whl-fg-d1b979",
+          "name": "fg-1.7.4.0-cp311-cp311-linux_aarch64.whl",
+          "version": "1.7.4.0",
+          "licenses": [
+            {
+              "expression": "BSD-2-Clause",
+              "acknowledgement": "declared"
+            }
+          ],
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "413eb90c1a60c10822076c958cdedf156deedbe955726bee31675960f52f246c49baa75707060e7809a8a9df16e02022aec3121b1fca414f3e7f259fb7b3c779"
+            }
+          ],
+          "description": "Python bindings for the FG Camera Library."
+        },
+        {
+          "type": "library",
+          "bom-ref": "whl-fg-83d648",
+          "name": "fg-1.7.4.0-cp312-cp312-linux_aarch64.whl",
+          "version": "1.7.4.0",
+          "licenses": [
+            {
+              "expression": "BSD-2-Clause",
+              "acknowledgement": "declared"
+            }
+          ],
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "fd0f0f98fa8cf63d0ca2b9cc7268e2b3dbfff7205f4fa688f7ff41e357f7d314d502922340aed2d66a881e98c2ddc767172b0341fae5617829e65e7b96245e35"
+            }
+          ],
+          "description": "Python bindings for the FG Camera Library."
+        },
+        {
+          "type": "library",
+          "bom-ref": "whl-fg-5ef54e",
+          "name": "fg-1.7.4.0-cp313-cp313-linux_aarch64.whl",
+          "version": "1.7.4.0",
+          "licenses": [
+            {
+              "expression": "BSD-2-Clause",
+              "acknowledgement": "declared"
+            }
+          ],
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "3ccbc03d884e96b2f2a3a7dd7d835bca1c78cd82c17ff79876ba52871d915e92a335c056cbfdb1baabea3eaaf53a306e219c3cbbb87dc38097e35e84bb58dcb0"
+            }
+          ],
+          "description": "Python bindings for the FG Camera Library."
+        },
+        {
+          "type": "library",
+          "bom-ref": "whl-fg-acf488",
+          "name": "fg-1.7.4.0-cp314-cp314-linux_aarch64.whl",
+          "version": "1.7.4.0",
+          "licenses": [
+            {
+              "expression": "BSD-2-Clause",
+              "acknowledgement": "declared"
+            }
+          ],
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "130138055c362c703d7d6efc3ef19f21dc3efef8401d240f691e1c3ce2777c4aa1e235fab4dd72b748fcd332a2a7432320ee456d21f30bfaff100dda99e78fc5"
+            }
+          ],
+          "description": "Python bindings for the FG Camera Library."
+        },
+        {
+          "type": "library",
+          "bom-ref": "whl-fg-cabb5a",
+          "name": "fg-1.7.4.0-cp35-cp35m-linux_aarch64.whl",
+          "version": "1.7.4.0",
+          "licenses": [
+            {
+              "expression": "BSD-2-Clause",
+              "acknowledgement": "declared"
+            }
+          ],
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "9d70f00fd38795c39381a8731295310bee757e5448505d9a91ce7ae346195889ccf5443a61729a970a9dceb8cc073c0a96747e28564d95e37117efd4cd8ce8d9"
+            }
+          ],
+          "description": "Python bindings for the FG Camera Library."
+        },
+        {
+          "type": "library",
+          "bom-ref": "whl-fg-164732",
+          "name": "fg-1.7.4.0-cp36-cp36m-linux_aarch64.whl",
+          "version": "1.7.4.0",
+          "licenses": [
+            {
+              "expression": "BSD-2-Clause",
+              "acknowledgement": "declared"
+            }
+          ],
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "557c316f2d70ae44fc34b45e0024d64e329fe01a857086c93e6bbb07cb2f1cb41a68ca1e2a8335647a664e58960514acf42a50e7c178fd1720a1255e2d5489d0"
+            }
+          ],
+          "description": "Python bindings for the FG Camera Library."
+        },
+        {
+          "type": "library",
+          "bom-ref": "whl-fg-5b136f",
+          "name": "fg-1.7.4.0-cp37-cp37m-linux_aarch64.whl",
+          "version": "1.7.4.0",
+          "licenses": [
+            {
+              "expression": "BSD-2-Clause",
+              "acknowledgement": "declared"
+            }
+          ],
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "47a9fe3dd4b767bc03df4cc933691752bafc6d2a35aa8e5e46a7f6cf2aadc23bd4a40ba4c9a3aa0e30328cf12049a3dda49ae124b5fe62c8028e4ecce29a3c76"
+            }
+          ],
+          "description": "Python bindings for the FG Camera Library."
+        },
+        {
+          "type": "library",
+          "bom-ref": "whl-fg-76a900",
+          "name": "fg-1.7.4.0-cp38-cp38-linux_aarch64.whl",
+          "version": "1.7.4.0",
+          "licenses": [
+            {
+              "expression": "BSD-2-Clause",
+              "acknowledgement": "declared"
+            }
+          ],
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "5522e6dac506ce4d603c8a9074d330fa40ff192130bdde4f41f25ca3937313650d519cd93b2809f532799fccd80d021197e7672628325e059424b5ab3e98d723"
+            }
+          ],
+          "description": "Python bindings for the FG Camera Library."
+        },
+        {
+          "type": "library",
+          "bom-ref": "whl-fg-3e34a3",
+          "name": "fg-1.7.4.0-cp39-cp39-linux_aarch64.whl",
+          "version": "1.7.4.0",
+          "licenses": [
+            {
+              "expression": "BSD-2-Clause",
+              "acknowledgement": "declared"
+            }
+          ],
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "e84afa592aa3a4ac97f1bdf8917a5463a364bb780a8958d656b41b6b69a8a18ad600177f2db1e263dfed18137446c15277d7a660843284f3be962a4823e3c2bb"
+            }
+          ],
+          "description": "Python bindings for the FG Camera Library."
+        },
+        {
+          "type": "library",
+          "bom-ref": "whl-vib-b3e045",
+          "name": "vib-1.7.16.0-cp310-cp310-linux_aarch64.whl",
+          "version": "1.7.16.0",
+          "licenses": [
+            {
+              "expression": "BSD-2-Clause",
+              "acknowledgement": "declared"
+            }
+          ],
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "82e1ad0559011213a601e400d7c14d44998d74b7cbc30df24ec8a8db652da1e724b4957a4c322cd1aa77cfe6871627332da3e9744dc7363a1e92a17537bed9f3"
+            }
+          ],
+          "description": "Python bindings for the VisionBox Interface Library."
+        },
+        {
+          "type": "library",
+          "bom-ref": "whl-vib-306e48",
+          "name": "vib-1.7.16.0-cp311-cp311-linux_aarch64.whl",
+          "version": "1.7.16.0",
+          "licenses": [
+            {
+              "expression": "BSD-2-Clause",
+              "acknowledgement": "declared"
+            }
+          ],
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "986b9608e571666f964d6e1fc9bbd1055a26033159e310d32ebc04f78a0c166f51ae027579e7a8856411c4e69e7c4306838b7575fd604fe778dc75bea450e253"
+            }
+          ],
+          "description": "Python bindings for the VisionBox Interface Library."
+        },
+        {
+          "type": "library",
+          "bom-ref": "whl-vib-e8c20a",
+          "name": "vib-1.7.16.0-cp312-cp312-linux_aarch64.whl",
+          "version": "1.7.16.0",
+          "licenses": [
+            {
+              "expression": "BSD-2-Clause",
+              "acknowledgement": "declared"
+            }
+          ],
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "9a393a3c88f54b20840764b6ece783a17ecd134793c4c9f557aab57359443926e32669836e67acc616d6a74f8f3aaae68d01e48ebda6f39df6d93162cbf20246"
+            }
+          ],
+          "description": "Python bindings for the VisionBox Interface Library."
+        },
+        {
+          "type": "library",
+          "bom-ref": "whl-vib-128b14",
+          "name": "vib-1.7.16.0-cp313-cp313-linux_aarch64.whl",
+          "version": "1.7.16.0",
+          "licenses": [
+            {
+              "expression": "BSD-2-Clause",
+              "acknowledgement": "declared"
+            }
+          ],
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "6e565d8417ba3d97caa9e5369a4ed3cd0ea252d01dcbe871aeb2cc5479bbe739262cbaafbc48557fe8604ec70a606d251b700e61eb009e4f128f11aaa71e2e6d"
+            }
+          ],
+          "description": "Python bindings for the VisionBox Interface Library."
+        },
+        {
+          "type": "library",
+          "bom-ref": "whl-vib-2fca1e",
+          "name": "vib-1.7.16.0-cp314-cp314-linux_aarch64.whl",
+          "version": "1.7.16.0",
+          "licenses": [
+            {
+              "expression": "BSD-2-Clause",
+              "acknowledgement": "declared"
+            }
+          ],
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "b1b4873c6c85fb56f5dd19e5f4445e4da6d43b2455b7dc9b037e8558076bc34cbabba4b3900115dfac9da3fb56eab6de771f5f88863d7bca822ad5a5df18b4f2"
+            }
+          ],
+          "description": "Python bindings for the VisionBox Interface Library."
+        },
+        {
+          "type": "library",
+          "bom-ref": "whl-vib-8815b0",
+          "name": "vib-1.7.16.0-cp35-cp35m-linux_aarch64.whl",
+          "version": "1.7.16.0",
+          "licenses": [
+            {
+              "expression": "BSD-2-Clause",
+              "acknowledgement": "declared"
+            }
+          ],
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "ce9b12317b105431cf76ea6fe0a6aed3e73e8b9347e89e442326b9e279ee9a5e6edb8cb3b2784cd1d857218b391f7a4f08602d2159ddf0f63efc7e390fed9fb5"
+            }
+          ],
+          "description": "Python bindings for the VisionBox Interface Library."
+        },
+        {
+          "type": "library",
+          "bom-ref": "whl-vib-d35e64",
+          "name": "vib-1.7.16.0-cp36-cp36m-linux_aarch64.whl",
+          "version": "1.7.16.0",
+          "licenses": [
+            {
+              "expression": "BSD-2-Clause",
+              "acknowledgement": "declared"
+            }
+          ],
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "8d6ac70da7ad7996c229143661faa8023d3e69ebb2839b5691d7da1893840ad1fc4e5a97b47764f7bc5788adc041b57404f1d3fd0b62d55f4a61ec131a24bea4"
+            }
+          ],
+          "description": "Python bindings for the VisionBox Interface Library."
+        },
+        {
+          "type": "library",
+          "bom-ref": "whl-vib-972483",
+          "name": "vib-1.7.16.0-cp37-cp37m-linux_aarch64.whl",
+          "version": "1.7.16.0",
+          "licenses": [
+            {
+              "expression": "BSD-2-Clause",
+              "acknowledgement": "declared"
+            }
+          ],
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "80ceabb4f072850d1f0d991d26ce309829fc81c9292d320e4eb085c1633a75758aa501870f9cdf9143f2f0cab0b558c3642610153f2e62b8eff609ce4f4fd3ce"
+            }
+          ],
+          "description": "Python bindings for the VisionBox Interface Library."
+        },
+        {
+          "type": "library",
+          "bom-ref": "whl-vib-59082d",
+          "name": "vib-1.7.16.0-cp38-cp38-linux_aarch64.whl",
+          "version": "1.7.16.0",
+          "licenses": [
+            {
+              "expression": "BSD-2-Clause",
+              "acknowledgement": "declared"
+            }
+          ],
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "ae4a15fe2bc26487c0919d2800238d71994b05867fb0d294e4ee5151acd6cb80b906bf2262f9ce5b2b4818b9e18eecdf78c24628597fb00e66f3dcbab2d81d20"
+            }
+          ],
+          "description": "Python bindings for the VisionBox Interface Library."
+        },
+        {
+          "type": "library",
+          "bom-ref": "whl-vib-913902",
+          "name": "vib-1.7.16.0-cp39-cp39-linux_aarch64.whl",
+          "version": "1.7.16.0",
+          "licenses": [
+            {
+              "expression": "BSD-2-Clause",
+              "acknowledgement": "declared"
+            }
+          ],
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "5b1489bd0de5abcc1f45198ce09db7885f7ea66dd96cbdc653a00bcda58de2846f0119e45e928e6bbc46e122821b6b50df0f2a98ba825a038c729cfe4dde75a3"
+            }
+          ],
+          "description": "Python bindings for the VisionBox Interface Library."
+        },
+        {
+          "type": "library",
+          "bom-ref": "bin-libAGEXHAL.so.1.7.16.0-fa7956",
+          "name": "libAGEXHAL.so.1.7.16.0",
+          "version": "1.7.16.0",
+          "licenses": [
+            {
+              "expression": "BSD-2-Clause",
+              "acknowledgement": "declared"
+            }
+          ],
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "976ff4f076cfeb2c8de5f257ec11bd498566b6724ab78b926279c041fa3837d8deea2de011f6783a77573550fc1ca6769579a96ca1f29d96f5713d925fc0bd8d"
+            }
+          ]
+        },
+        {
+          "type": "library",
+          "bom-ref": "bin-libFGCamera.so.1.7.4.0-49b7c2",
+          "name": "libFGCamera.so.1.7.4.0",
+          "version": "1.7.16.0",
+          "licenses": [
+            {
+              "expression": "BSD-2-Clause",
+              "acknowledgement": "declared"
+            }
+          ],
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "31a0e29f7b2a2da0cf6be4691b00300cede9849ffea3485d0e72b5fef8dd0307972c7da4a454d086bd52f323e2866d5515b21aa5a027a9392c8063ec5769599e"
+            }
+          ]
+        },
+        {
+          "type": "library",
+          "bom-ref": "bin-libVIBInterface.so.1.7.16.0-153e12",
+          "name": "libVIBInterface.so.1.7.16.0",
+          "version": "1.7.16.0",
+          "licenses": [
+            {
+              "expression": "BSD-2-Clause",
+              "acknowledgement": "declared"
+            }
+          ],
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "88917d42d05e1ff9379f3f7ec98748384eea5f458788bd95b463a1127420ead4d59ce8c702bf9c2b3c747b6bcd8dd558dc329951c9b3fe27096b393843b3c350"
+            }
+          ]
+        },
+        {
+          "type": "device-driver",
+          "bom-ref": "dkms-vsmipi-1",
+          "name": "vsmipi",
+          "version": "1.4.0.1",
+          "licenses": [
+            {
+              "expression": "GPL-2.0",
+              "acknowledgement": "declared"
+            }
+          ]
+        },
+        {
+          "type": "device-driver",
+          "bom-ref": "dkms-imago_fpga-2",
+          "name": "imago_fpga",
+          "version": "1.3.3.1",
+          "licenses": [
+            {
+              "expression": "GPL-2.0",
+              "acknowledgement": "declared"
+            }
+          ]
+        },
+        {
+          "type": "device-driver",
+          "bom-ref": "dkms-vcxm2_mipi-3",
+          "name": "vcxm2_mipi",
+          "version": "1.0.0.2",
+          "licenses": [
+            {
+              "expression": "GPL-2.0",
+              "acknowledgement": "declared"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "dep-libc6",
+      "name": "libc6",
+      "version": ">= 2.24",
+      "purl": "pkg:deb/debian/libc6@2.24?arch=arm64",
+      "scope": "required",
+      "isExternal": true
+    },
+    {
+      "type": "library",
+      "bom-ref": "dep-libstdc++6",
+      "name": "libstdc++6",
+      "version": "unspecified",
+      "purl": "pkg:deb/debian/libstdc%2B%2B6?arch=arm64",
+      "scope": "required",
+      "isExternal": true
+    },
+    {
+      "type": "library",
+      "bom-ref": "dep-gcc",
+      "name": "gcc",
+      "version": "unspecified",
+      "purl": "pkg:deb/debian/gcc?arch=arm64",
+      "scope": "required",
+      "isExternal": true
+    },
+    {
+      "type": "library",
+      "bom-ref": "dep-make",
+      "name": "make",
+      "version": "unspecified",
+      "purl": "pkg:deb/debian/make?arch=arm64",
+      "scope": "required",
+      "isExternal": true
+    },
+    {
+      "type": "library",
+      "bom-ref": "dep-binutils",
+      "name": "binutils",
+      "version": "unspecified",
+      "purl": "pkg:deb/debian/binutils?arch=arm64",
+      "scope": "required",
+      "isExternal": true
+    },
+    {
+      "type": "library",
+      "bom-ref": "dep-dkms",
+      "name": "dkms",
+      "version": "unspecified",
+      "purl": "pkg:deb/debian/dkms?arch=arm64",
+      "scope": "required",
+      "isExternal": true
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "CDXRef-DOCUMENT",
+      "dependsOn": [
+        "whl-fg-c678d2",
+        "whl-fg-d1b979",
+        "whl-fg-83d648",
+        "whl-fg-5ef54e",
+        "whl-fg-acf488",
+        "whl-fg-cabb5a",
+        "whl-fg-164732",
+        "whl-fg-5b136f",
+        "whl-fg-76a900",
+        "whl-fg-3e34a3",
+        "whl-vib-b3e045",
+        "whl-vib-306e48",
+        "whl-vib-e8c20a",
+        "whl-vib-128b14",
+        "whl-vib-2fca1e",
+        "whl-vib-8815b0",
+        "whl-vib-d35e64",
+        "whl-vib-972483",
+        "whl-vib-59082d",
+        "whl-vib-913902",
+        "bin-libAGEXHAL.so.1.7.16.0-fa7956",
+        "bin-libFGCamera.so.1.7.4.0-49b7c2",
+        "bin-libVIBInterface.so.1.7.16.0-153e12",
+        "dkms-vsmipi-1",
+        "dkms-imago_fpga-2",
+        "dkms-vcxm2_mipi-3",
+        "dep-libc6",
+        "dep-libstdc++6",
+        "dep-gcc",
+        "dep-make",
+        "dep-binutils",
+        "dep-dkms"
+      ]
+    },
+    {
+      "ref": "whl-fg-c678d2",
+      "dependsOn": []
+    },
+    {
+      "ref": "whl-fg-d1b979",
+      "dependsOn": []
+    },
+    {
+      "ref": "whl-fg-83d648",
+      "dependsOn": []
+    },
+    {
+      "ref": "whl-fg-5ef54e",
+      "dependsOn": []
+    },
+    {
+      "ref": "whl-fg-acf488",
+      "dependsOn": []
+    },
+    {
+      "ref": "whl-fg-cabb5a",
+      "dependsOn": []
+    },
+    {
+      "ref": "whl-fg-164732",
+      "dependsOn": []
+    },
+    {
+      "ref": "whl-fg-5b136f",
+      "dependsOn": []
+    },
+    {
+      "ref": "whl-fg-76a900",
+      "dependsOn": []
+    },
+    {
+      "ref": "whl-fg-3e34a3",
+      "dependsOn": []
+    },
+    {
+      "ref": "whl-vib-b3e045",
+      "dependsOn": []
+    },
+    {
+      "ref": "whl-vib-306e48",
+      "dependsOn": []
+    },
+    {
+      "ref": "whl-vib-e8c20a",
+      "dependsOn": []
+    },
+    {
+      "ref": "whl-vib-128b14",
+      "dependsOn": []
+    },
+    {
+      "ref": "whl-vib-2fca1e",
+      "dependsOn": []
+    },
+    {
+      "ref": "whl-vib-8815b0",
+      "dependsOn": []
+    },
+    {
+      "ref": "whl-vib-d35e64",
+      "dependsOn": []
+    },
+    {
+      "ref": "whl-vib-972483",
+      "dependsOn": []
+    },
+    {
+      "ref": "whl-vib-59082d",
+      "dependsOn": []
+    },
+    {
+      "ref": "whl-vib-913902",
+      "dependsOn": []
+    },
+    {
+      "ref": "bin-libAGEXHAL.so.1.7.16.0-fa7956",
+      "dependsOn": []
+    },
+    {
+      "ref": "bin-libFGCamera.so.1.7.4.0-49b7c2",
+      "dependsOn": []
+    },
+    {
+      "ref": "bin-libVIBInterface.so.1.7.16.0-153e12",
+      "dependsOn": []
+    },
+    {
+      "ref": "dkms-vsmipi-1",
+      "dependsOn": []
+    },
+    {
+      "ref": "dkms-imago_fpga-2",
+      "dependsOn": []
+    },
+    {
+      "ref": "dkms-vcxm2_mipi-3",
+      "dependsOn": []
+    },
+    {
+      "ref": "dep-libc6",
+      "dependsOn": []
+    },
+    {
+      "ref": "dep-libstdc++6",
+      "dependsOn": []
+    },
+    {
+      "ref": "dep-gcc",
+      "dependsOn": []
+    },
+    {
+      "ref": "dep-make",
+      "dependsOn": []
+    },
+    {
+      "ref": "dep-binutils",
+      "dependsOn": []
+    },
+    {
+      "ref": "dep-dkms",
+      "dependsOn": []
+    }
+  ]
+}
