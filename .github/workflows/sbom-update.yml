@@ -23,15 +23,15 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y colorized-logs
           mkdir html
-          for dir in linux viewit; do
+          for dir in linux viewit imago-sdk; do
             cd sbom/$dir
-            sboms=$(ls *-sbom.cdx.json)
-            while IFS= read -r sbom; do
-              report_name=$(basename $sbom -sbom.cdx.json)
-              report_file=../../report/$dir/$report_name.txt
+            sboms=$(ls *.cdx.json)
+            while IFS= read -r sbom_file; do
+              sbom_name=$(basename $(basename $sbom_file .cdx.json) -sbom)
+              report_file=../../report/$dir/$sbom_name.txt
               if [ -f $report_file ]; then
                 echo "Converting report $report_file to HTML"
-                DISTRO=$(jq -r '.components[] | select(.name == "libc6") | .purl' $sbom | grep -o 'distro=[^&]*')
+                DISTRO=$(jq -r '.components[] | select(.name == "libc6") | .purl' $sbom_file | grep -o 'distro=[^&]*')
                 if [[ "$DISTRO" = *"debian"* ]]; then
                     # URL="https:\/\/security-tracker.debian.org\/tracker\/"
                     URL="https:\/\/deb.freexian.com\/extended-lts\/tracker\/"
@@ -40,7 +40,7 @@ jobs:
                 else
                     URL="https:\/\/www.cve.org\/CVERecord?id="
                 fi
-                (echo -e "\e[1m\e[4mCVE report for $report_name\e[0m\n" && cat $report_file) | ansi2html --title "CVE $report_name" --no-wrap --style 'a {color: white;}' | sed -E "s/(CVE-[0-9]{4}-[0-9]{4,7})/<a href=\"$URL\1\">\1<\/a>/g" > ../../html/$report_name.html
+                (echo -e "\e[1m\e[4mCVE report for $sbom_name\e[0m\n" && cat $report_file) | ansi2html --title "CVE $sbom_name" --no-wrap --style 'a {color: white;}' | sed -E "s/(CVE-[0-9]{4}-[0-9]{4,7})/<a href=\"$URL\1\">\1<\/a>/g" > ../../html/$sbom_name.html
               else
                 echo "Report $report_file not found"
               fi
@@ -65,6 +65,7 @@ jobs:
 
           ## Table of contents
           - [Linux Images](#linux-images)
+          - [Linux SDK](#linux-sdk)
           - [ViewIT](#viewit)
 
           ## Linux Images
@@ -73,14 +74,38 @@ jobs:
           echo "| Linux Image | SBOM | Vulnerability Report ($(date --rfc-3339=date)) |" >> html/index.md
           echo "| :--- | :--- | :--- |" >> html/index.md
           cd sbom/linux
-          sboms=$(ls *-sbom.cdx.json)
+          sboms=$(ls *.cdx.json)
           while IFS= read -r sbom_file; do
-            sbom_name=$(basename $sbom_file -sbom.cdx.json)
+            sbom_name=$(basename $(basename $sbom_file .cdx.json) -sbom)
             report_file=$sbom_name.html
             if [ -f ../../html/$report_file ]; then
               echo "|$sbom_name|[$sbom_file](https://github.com/IMAGO-Technologies/sbom/blob/master/sbom/linux/$sbom_file)|[$sbom_name]($report_file)|" >> ../../html/index.md
             else
               echo "|$sbom_name|[$sbom_file](https://github.com/IMAGO-Technologies/sbom/blob/master/sbom/linux/$sbom_file)|-|" >> ../../html/index.md
+            fi
+          done <<< "$sboms"
+          cd ../..
+          cat << 'EOF' >> html/index.md
+
+          ## Linux SDK
+
+          The SBOM for the Linux SDK includes all dependencies for the package.
+
+          EOF
+          echo "| Package | Version | Architecture | SBOM | Vulnerability Report ($(date --rfc-3339=date)) |" >> html/index.md
+          echo "| :--- | :--- | :--- | :--- | :--- |" >> html/index.md
+          cd sbom/linux-sdk
+          sboms=$(ls *.cdx.json)
+          while IFS= read -r sbom_file; do
+            sbom_name=$(basename $(basename $sbom_file .cdx.json) -sbom)
+            deb_name=$(echo $sbom_name | cut -d '_' -f 1)
+            version=$(echo $sbom_name | cut -d '_' -f 2)
+            arch=$(echo $sbom_name | cut -d '_' -f 3)
+            report_file=$sbom_name.html
+            if [ -f ../../html/$report_file ]; then
+              echo "|$deb_name|$version|$arch|[$sbom_file](https://github.com/IMAGO-Technologies/sbom/blob/master/sbom/linux-sdk/$sbom_file)|[$sbom_name]($report_file)|" >> ../../html/index.md
+            else
+              echo "|$deb_name|$version|$arch|[$sbom_file](https://github.com/IMAGO-Technologies/sbom/blob/master/sbom/linux-sdk/$sbom_file)|-|" >> ../../html/index.md
             fi
           done <<< "$sboms"
           cd ../..
@@ -94,9 +119,9 @@ jobs:
           echo "| Package | Version | Architecture | SBOM | Vulnerability Report ($(date --rfc-3339=date)) |" >> html/index.md
           echo "| :--- | :--- | :--- | :--- | :--- |" >> html/index.md
           cd sbom/viewit
-          sboms=$(ls *-sbom.cdx.json)
+          sboms=$(ls *.cdx.json)
           while IFS= read -r sbom_file; do
-            sbom_name=$(basename $sbom_file -sbom.cdx.json)
+            sbom_name=$(basename $(basename $sbom_file .cdx.json) -sbom)
             deb_name=$(echo $sbom_name | cut -d '_' -f 1)
             version=$(echo $sbom_name | cut -d '_' -f 2)
             arch=$(echo $sbom_name | cut -d '_' -f 3)
