@@ -79,9 +79,9 @@ jobs:
           while IFS= read -r sbom_file; do
             sbom_name=$(basename $(basename $sbom_file .cdx.json) -sbom)
             report_file=$sbom_name.html
-            echo -n "|$sbom_name|[$sbom_file](https://github.com/IMAGO-Technologies/sbom/blob/master/sbom/linux/$sbom_file)"
+            echo -n "|$sbom_name|[$sbom_file](https://github.com/IMAGO-Technologies/sbom/blob/master/sbom/linux/$sbom_file)" >> ../../html/index.md
             if [ -f ${sbom_file}.asc ]; then
-              echo -n " / [signature](https://github.com/IMAGO-Technologies/sbom/blob/master/sbom/linux/${sbom_file}.asc)"
+              echo -n " / [signature](https://github.com/IMAGO-Technologies/sbom/blob/master/sbom/linux/${sbom_file}.asc)" >> ../../html/index.md
             fi
             if [ -f ../../html/$report_file ]; then
               echo "|[$sbom_name]($report_file)|" >> ../../html/index.md
@@ -107,10 +107,14 @@ jobs:
             version=$(echo $sbom_name | cut -d '_' -f 2)
             arch=$(echo $sbom_name | cut -d '_' -f 3)
             report_file=$sbom_name.html
+            echo -n "|$deb_name|$version|$arch|[$sbom_file](https://github.com/IMAGO-Technologies/sbom/blob/master/sbom/linux-sdk/$sbom_file)" >> ../../html/index.md
+            if [ -f ${sbom_file}.asc ]; then
+              echo -n " / [signature](https://github.com/IMAGO-Technologies/sbom/blob/master/sbom/linux-sdk/${sbom_file}.asc)" >> ../../html/index.md
+            fi
             if [ -f ../../html/$report_file ]; then
-              echo "|$deb_name|$version|$arch|[$sbom_file](https://github.com/IMAGO-Technologies/sbom/blob/master/sbom/linux-sdk/$sbom_file)|[$sbom_name]($report_file)|" >> ../../html/index.md
+              echo "|[$sbom_name]($report_file)|" >> ../../html/index.md
             else
-              echo "|$deb_name|$version|$arch|[$sbom_file](https://github.com/IMAGO-Technologies/sbom/blob/master/sbom/linux-sdk/$sbom_file)|-|" >> ../../html/index.md
+              echo "|-|" >> ../../html/index.md
             fi
           done <<< "$sboms"
           cd ../..
@@ -131,10 +135,14 @@ jobs:
             version=$(echo $sbom_name | cut -d '_' -f 2)
             arch=$(echo $sbom_name | cut -d '_' -f 3)
             report_file=$sbom_name.html
+            echo -n "|$deb_name|$version|$arch|[$sbom_file](https://github.com/IMAGO-Technologies/sbom/blob/master/sbom/viewit/$sbom_file)" >> ../../html/index.md
+            if [ -f ${sbom_file}.asc ]; then
+              echo -n " / [signature](https://github.com/IMAGO-Technologies/sbom/blob/master/sbom/viewit/${sbom_file}.asc)" >> ../../html/index.md
+            fi
             if [ -f ../../html/$report_file ]; then
-              echo "|$deb_name|$version|$arch|[$sbom_file](https://github.com/IMAGO-Technologies/sbom/blob/master/sbom/viewit/$sbom_file)|[$sbom_name]($report_file)|" >> ../../html/index.md
+              echo "|[$sbom_name]($report_file)|" >> ../../html/index.md
             else
-              echo "|$deb_name|$version|$arch|[$sbom_file](https://github.com/IMAGO-Technologies/sbom/blob/master/sbom/viewit/$sbom_file)|-|" >> ../../html/index.md
+              echo "|-|" >> ../../html/index.md
             fi
           done <<< "$sboms"
           cd ../..
