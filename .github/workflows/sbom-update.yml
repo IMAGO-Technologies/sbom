@@ -52,10 +52,11 @@ jobs:
         run: |
           echo "name: SBOMs and Vulnerability Reports" > html/_config.yml
           echo "title: null" >> html/_config.yml
-          cat << 'EOF' > html/index.md
-          # IMAGO Technologies: SBOMs and Vulnerability Reports
+          echo "# SBOMs and Vulnerability Reports ($(date --rfc-3339=date))" > html/index.md
+          cat << 'EOF' >> html/index.md
 
-          SBOMs are provided in CycloneDX JSON format.
+          All SBOMs are provided in CycloneDX JSON format. The SBOM files are signed using ASCII-armored OpenPGP signatures.
+          The public key can be downloaded here: [public-key.asc](https://deb.imago.tech/public-key.asc).
 
           All SBOMs are scanned for known vulnerabilities on a regular basis using [grype](https://github.com/anchore/grype).
           The vulnerability report contains a table with affected packages and the CVE IDs with a link to Security Bug Tracker
@@ -71,17 +72,21 @@ jobs:
           ## Linux Images
 
           EOF
-          echo "| Linux Image | SBOM | Vulnerability Report ($(date --rfc-3339=date)) |" >> html/index.md
+          echo "| Linux Image | SBOM | Vulnerability Report |" >> html/index.md
           echo "| :--- | :--- | :--- |" >> html/index.md
           cd sbom/linux
           sboms=$(ls *.cdx.json)
           while IFS= read -r sbom_file; do
             sbom_name=$(basename $(basename $sbom_file .cdx.json) -sbom)
             report_file=$sbom_name.html
+            echo -n "|$sbom_name|[$sbom_file](https://github.com/IMAGO-Technologies/sbom/blob/master/sbom/linux/$sbom_file)"
+            if [ -f ${sbom_file}.asc ]; then
+              echo -n " / [signature](https://github.com/IMAGO-Technologies/sbom/blob/master/sbom/linux/${sbom_file}.asc)"
+            fi
             if [ -f ../../html/$report_file ]; then
-              echo "|$sbom_name|[$sbom_file](https://github.com/IMAGO-Technologies/sbom/blob/master/sbom/linux/$sbom_file)|[$sbom_name]($report_file)|" >> ../../html/index.md
+              echo "|[$sbom_name]($report_file)|" >> ../../html/index.md
             else
-              echo "|$sbom_name|[$sbom_file](https://github.com/IMAGO-Technologies/sbom/blob/master/sbom/linux/$sbom_file)|-|" >> ../../html/index.md
+              echo "|-|" >> ../../html/index.md
             fi
           done <<< "$sboms"
           cd ../..
@@ -92,7 +97,7 @@ jobs:
           The SBOM for the Linux SDK includes all dependencies for the package.
 
           EOF
-          echo "| Package | Version | Architecture | SBOM | Vulnerability Report ($(date --rfc-3339=date)) |" >> html/index.md
+          echo "| Package | Version | Architecture | SBOM | Vulnerability Report |" >> html/index.md
           echo "| :--- | :--- | :--- | :--- | :--- |" >> html/index.md
           cd sbom/linux-sdk
           sboms=$(ls *.cdx.json)
@@ -116,7 +121,7 @@ jobs:
           The SBOM for ViewIT includes all dependencies for the package.
 
           EOF
-          echo "| Package | Version | Architecture | SBOM | Vulnerability Report ($(date --rfc-3339=date)) |" >> html/index.md
+          echo "| Package | Version | Architecture | SBOM | Vulnerability Report |" >> html/index.md
           echo "| :--- | :--- | :--- | :--- | :--- |" >> html/index.md
           cd sbom/viewit
           sboms=$(ls *.cdx.json)
