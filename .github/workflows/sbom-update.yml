@@ -31,7 +31,7 @@ jobs:
               report_file=../../report/$dir/$sbom_name.txt
               if [ -f $report_file ]; then
                 echo "Converting report $report_file to HTML"
-                if ! grep -q "No vulnerabilities found" $sbom_file; then
+                if ! grep -q "No vulnerabilities found" $report_file; then
                   DISTRO=$(jq -r '.components[] | select(.name == "libc6") | .purl' $sbom_file | grep -o 'distro=[^&]*')
                   if [[ "$DISTRO" = *"debian"* ]]; then
                       # URL="https:\/\/security-tracker.debian.org\/tracker\/"
