@@ -31,14 +31,16 @@ jobs:
               report_file=../../report/$dir/$sbom_name.txt
               if [ -f $report_file ]; then
                 echo "Converting report $report_file to HTML"
-                DISTRO=$(jq -r '.components[] | select(.name == "libc6") | .purl' $sbom_file | grep -o 'distro=[^&]*')
-                if [[ "$DISTRO" = *"debian"* ]]; then
-                    # URL="https:\/\/security-tracker.debian.org\/tracker\/"
-                    URL="https:\/\/deb.freexian.com\/extended-lts\/tracker\/"
-                elif [[ "$DISTRO" = *"ubuntu"* ]]; then
-                    URL="https:\/\/ubuntu.com\/security\/"
-                else
-                    URL="https:\/\/www.cve.org\/CVERecord?id="
+                if ! grep -q "No vulnerabilities found" $sbom_file; then
+                  DISTRO=$(jq -r '.components[] | select(.name == "libc6") | .purl' $sbom_file | grep -o 'distro=[^&]*')
+                  if [[ "$DISTRO" = *"debian"* ]]; then
+                      # URL="https:\/\/security-tracker.debian.org\/tracker\/"
+                      URL="https:\/\/deb.freexian.com\/extended-lts\/tracker\/"
+                  elif [[ "$DISTRO" = *"ubuntu"* ]]; then
+                      URL="https:\/\/ubuntu.com\/security\/"
+                  else
+                      URL="https:\/\/www.cve.org\/CVERecord?id="
+                  fi
                 fi
                 (echo -e "\e[1m\e[4mCVE report for $sbom_name\e[0m\n" && cat $report_file) | ansi2html --title "CVE $sbom_name" --no-wrap --style 'a {color: white;}' | sed -E "s/(CVE-[0-9]{4}-[0-9]{4,7})/<a href=\"$URL\1\">\1<\/a>/g" > ../../html/$sbom_name.html
               else
