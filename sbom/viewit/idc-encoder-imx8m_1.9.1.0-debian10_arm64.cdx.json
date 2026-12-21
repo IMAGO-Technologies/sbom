@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:c96f7030-ebdd-455a-92d9-553db51395d7",
+  "serialNumber": "urn:uuid:1fc747db-9b7f-46d1-8796-a959a1b3831d",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-11-09T08:44:35Z",
+    "timestamp": "2026-12-21T10:53:07Z",
     "lifecycles": [
       {
         "phase": "operations"
@@ -62,7 +62,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/debian/idc-encoder-imx8m@1.9.1.0-debian10?arch=arm64&distro=debian-10.0/",
+      "purl": "pkg:deb/imago/idc-encoder-imx8m@1.9.1.0-debian10?arch=arm64&distro=debian-10.0/",
       "properties": [
         {
           "name": "License Comments",

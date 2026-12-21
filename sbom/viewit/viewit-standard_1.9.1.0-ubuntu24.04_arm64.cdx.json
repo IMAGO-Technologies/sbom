@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:a715f983-6ff3-49fe-9a4e-96f02ad1bbb9",
+  "serialNumber": "urn:uuid:c0c266ed-694f-459a-a4f2-0414ed9bd97a",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-11T11:35:03Z",
+    "timestamp": "2026-12-21T10:46:49Z",
     "lifecycles": [
       {
         "phase": "operations"
@@ -133,7 +133,7 @@
       "type": "library",
       "bom-ref": "4-python3.12",
       "name": "python3.12",
-      "version": "3.12.3-1ubuntu0.18",
+      "version": "3.12.3-1ubuntu0.19",
       "supplier": {
         "name": "Ubuntu Core Developers",
         "contact": [
@@ -142,10 +142,10 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_core_developers:python3.12:3.12.3-1ubuntu0.18:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_core_developers:python3.12:3.12.3-1ubuntu0.19:*:*:*:*:*:*:*",
       "description": "Interactive high-level object-oriented language (version 3.12)",
       "copyright": "Copyright: Upstream Author: Guido van Rossum <guido@cwi.nl> and others.",
-      "purl": "pkg:deb/ubuntu/python3.12@3.12.3-1ubuntu0.18?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/python3.12@3.12.3-1ubuntu0.19?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -157,7 +157,7 @@
       "type": "library",
       "bom-ref": "5-python3.12-minimal",
       "name": "python3.12-minimal",
-      "version": "3.12.3-1ubuntu0.18",
+      "version": "3.12.3-1ubuntu0.19",
       "supplier": {
         "name": "Ubuntu Core Developers",
         "contact": [
@@ -166,10 +166,10 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_core_developers:python3.12-minimal:3.12.3-1ubuntu0.18:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_core_developers:python3.12-minimal:3.12.3-1ubuntu0.19:*:*:*:*:*:*:*",
       "description": "Minimal subset of the Python language (version 3.12)",
       "copyright": "Copyright: Upstream Author: Guido van Rossum <guido@cwi.nl> and others.",
-      "purl": "pkg:deb/ubuntu/python3.12-minimal@3.12.3-1ubuntu0.18?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/python3.12-minimal@3.12.3-1ubuntu0.19?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -181,7 +181,7 @@
       "type": "library",
       "bom-ref": "6-libpython3.12-minimal",
       "name": "libpython3.12-minimal",
-      "version": "3.12.3-1ubuntu0.18",
+      "version": "3.12.3-1ubuntu0.19",
       "supplier": {
         "name": "Ubuntu Core Developers",
         "contact": [
@@ -190,10 +190,10 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_core_developers:libpython3.12-minimal:3.12.3-1ubuntu0.18:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_core_developers:libpython3.12-minimal:3.12.3-1ubuntu0.19:*:*:*:*:*:*:*",
       "description": "Minimal subset of the Python language (version 3.12)",
       "copyright": "Copyright: Upstream Author: Guido van Rossum <guido@cwi.nl> and others.",
-      "purl": "pkg:deb/ubuntu/libpython3.12-minimal@3.12.3-1ubuntu0.18?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libpython3.12-minimal@3.12.3-1ubuntu0.19?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -229,7 +229,7 @@
       "type": "library",
       "bom-ref": "8-libgcc-s1",
       "name": "libgcc-s1",
-      "version": "14.2.0-4ubuntu2~24.04.1",
+      "version": "14.2.0-4ubuntu2~24.04.2",
       "supplier": {
         "name": "Ubuntu Core developers",
         "contact": [
@@ -238,7 +238,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_core_developers:libgcc-s1:14.2.0-4ubuntu2\\~24.04.1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_core_developers:libgcc-s1:14.2.0-4ubuntu2\\~24.04.2:*:*:*:*:*:*:*",
       "description": "GCC support library",
       "externalReferences": [
         {
@@ -247,13 +247,13 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libgcc-s1@14.2.0-4ubuntu2~24.04.1?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/libgcc-s1@14.2.0-4ubuntu2~24.04.2?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
       "bom-ref": "9-gcc-14-base",
       "name": "gcc-14-base",
-      "version": "14.2.0-4ubuntu2~24.04.1",
+      "version": "14.2.0-4ubuntu2~24.04.2",
       "supplier": {
         "name": "Ubuntu Core developers",
         "contact": [
@@ -262,7 +262,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_core_developers:gcc-14-base:14.2.0-4ubuntu2\\~24.04.1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_core_developers:gcc-14-base:14.2.0-4ubuntu2\\~24.04.2:*:*:*:*:*:*:*",
       "description": "GCC, the GNU Compiler Collection (base package)",
       "externalReferences": [
         {
@@ -271,7 +271,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/gcc-14-base@14.2.0-4ubuntu2~24.04.1?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/gcc-14-base@14.2.0-4ubuntu2~24.04.2?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
@@ -400,7 +400,7 @@
       "type": "library",
       "bom-ref": "13-libpython3.12-stdlib",
       "name": "libpython3.12-stdlib",
-      "version": "3.12.3-1ubuntu0.18",
+      "version": "3.12.3-1ubuntu0.19",
       "supplier": {
         "name": "Ubuntu Core Developers",
         "contact": [
@@ -409,10 +409,10 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_core_developers:libpython3.12-stdlib:3.12.3-1ubuntu0.18:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_core_developers:libpython3.12-stdlib:3.12.3-1ubuntu0.19:*:*:*:*:*:*:*",
       "description": "Interactive high-level object-oriented language (standard library, version 3.12)",
       "copyright": "Copyright: Upstream Author: Guido van Rossum <guido@cwi.nl> and others.",
-      "purl": "pkg:deb/ubuntu/libpython3.12-stdlib@3.12.3-1ubuntu0.18?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libpython3.12-stdlib@3.12.3-1ubuntu0.19?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -1046,7 +1046,7 @@
       "type": "library",
       "bom-ref": "32-libgfortran5",
       "name": "libgfortran5",
-      "version": "14.2.0-4ubuntu2~24.04.1",
+      "version": "14.2.0-4ubuntu2~24.04.2",
       "supplier": {
         "name": "Ubuntu Core developers",
         "contact": [
@@ -1055,7 +1055,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_core_developers:libgfortran5:14.2.0-4ubuntu2\\~24.04.1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_core_developers:libgfortran5:14.2.0-4ubuntu2\\~24.04.2:*:*:*:*:*:*:*",
       "description": "Runtime library for GNU Fortran applications",
       "externalReferences": [
         {
@@ -1064,13 +1064,13 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libgfortran5@14.2.0-4ubuntu2~24.04.1?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/libgfortran5@14.2.0-4ubuntu2~24.04.2?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
       "bom-ref": "33-python3-pkg-resources",
       "name": "python3-pkg-resources",
-      "version": "68.1.2-2ubuntu1.2",
+      "version": "68.1.2-2ubuntu1.3",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -1079,7 +1079,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:python3-pkg-resources:68.1.2-2ubuntu1.2:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:python3-pkg-resources:68.1.2-2ubuntu1.3:*:*:*:*:*:*:*",
       "description": "Package Discovery and Resource Access using pkg_resources",
       "licenses": [
         {
@@ -1099,7 +1099,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/python3-pkg-resources@68.1.2-2ubuntu1.2?arch=all&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/python3-pkg-resources@68.1.2-2ubuntu1.3?arch=all&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -1813,7 +1813,7 @@
       "type": "library",
       "bom-ref": "59-libzstd1",
       "name": "libzstd1",
-      "version": "1.5.5+dfsg2-2build1.1",
+      "version": "1.5.5+dfsg2-2ubuntu0.1",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -1822,7 +1822,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libzstd1:1.5.5\\+dfsg2-2build1.1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libzstd1:1.5.5\\+dfsg2-2ubuntu0.1:*:*:*:*:*:*:*",
       "description": "fast lossless compression algorithm",
       "licenses": [
         {
@@ -1838,7 +1838,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libzstd1@1.5.5+dfsg2-2build1.1?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libzstd1@1.5.5+dfsg2-2ubuntu0.1?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -1922,7 +1922,7 @@
       "type": "library",
       "bom-ref": "62-libstdc++6",
       "name": "libstdc++6",
-      "version": "14.2.0-4ubuntu2~24.04.1",
+      "version": "14.2.0-4ubuntu2~24.04.2",
       "supplier": {
         "name": "Ubuntu Core developers",
         "contact": [
@@ -1931,7 +1931,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_core_developers:libstdc\\+\\+6:14.2.0-4ubuntu2\\~24.04.1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_core_developers:libstdc\\+\\+6:14.2.0-4ubuntu2\\~24.04.2:*:*:*:*:*:*:*",
       "description": "GNU Standard C++ Library v3",
       "externalReferences": [
         {
@@ -1940,7 +1940,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libstdc++6@14.2.0-4ubuntu2~24.04.1?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/libstdc++6@14.2.0-4ubuntu2~24.04.2?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
@@ -3059,7 +3059,7 @@
       "type": "library",
       "bom-ref": "94-libcurl4t64",
       "name": "libcurl4t64",
-      "version": "8.5.0-2ubuntu10.16",
+      "version": "8.5.0-2ubuntu10.17",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -3068,7 +3068,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libcurl4t64:8.5.0-2ubuntu10.16:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libcurl4t64:8.5.0-2ubuntu10.17:*:*:*:*:*:*:*",
       "description": "easy-to-use client-side URL transfer library (OpenSSL flavour)",
       "licenses": [
         {
@@ -3088,7 +3088,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libcurl4t64@8.5.0-2ubuntu10.16?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libcurl4t64@8.5.0-2ubuntu10.17?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -4410,7 +4410,7 @@
       "type": "library",
       "bom-ref": "132-libcurl3t64-gnutls",
       "name": "libcurl3t64-gnutls",
-      "version": "8.5.0-2ubuntu10.16",
+      "version": "8.5.0-2ubuntu10.17",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -4419,7 +4419,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libcurl3t64-gnutls:8.5.0-2ubuntu10.16:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libcurl3t64-gnutls:8.5.0-2ubuntu10.17:*:*:*:*:*:*:*",
       "description": "easy-to-use client-side URL transfer library (GnuTLS flavour)",
       "licenses": [
         {
@@ -4439,7 +4439,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libcurl3t64-gnutls@8.5.0-2ubuntu10.16?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libcurl3t64-gnutls@8.5.0-2ubuntu10.17?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -8283,7 +8283,7 @@
       "type": "library",
       "bom-ref": "239-libarchive13t64",
       "name": "libarchive13t64",
-      "version": "3.7.2-2ubuntu0.9",
+      "version": "3.7.2-2ubuntu0.10",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -8292,7 +8292,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libarchive13t64:3.7.2-2ubuntu0.9:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libarchive13t64:3.7.2-2ubuntu0.10:*:*:*:*:*:*:*",
       "description": "Multi-format archive and compression library (shared library)",
       "licenses": [
         {
@@ -8312,7 +8312,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libarchive13t64@3.7.2-2ubuntu0.9?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libarchive13t64@3.7.2-2ubuntu0.10?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -8365,7 +8365,7 @@
       "type": "library",
       "bom-ref": "241-libgomp1",
       "name": "libgomp1",
-      "version": "14.2.0-4ubuntu2~24.04.1",
+      "version": "14.2.0-4ubuntu2~24.04.2",
       "supplier": {
         "name": "Ubuntu Core developers",
         "contact": [
@@ -8374,7 +8374,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_core_developers:libgomp1:14.2.0-4ubuntu2\\~24.04.1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_core_developers:libgomp1:14.2.0-4ubuntu2\\~24.04.2:*:*:*:*:*:*:*",
       "description": "GCC OpenMP (GOMP) support library",
       "externalReferences": [
         {
@@ -8383,7 +8383,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libgomp1@14.2.0-4ubuntu2~24.04.1?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/libgomp1@14.2.0-4ubuntu2~24.04.2?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
@@ -9338,7 +9338,7 @@
       "type": "library",
       "bom-ref": "268-libgdk-pixbuf-2.0-0",
       "name": "libgdk-pixbuf-2.0-0",
-      "version": "2.42.10+dfsg-3ubuntu3.3",
+      "version": "2.42.10+dfsg-3ubuntu3.4",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -9347,7 +9347,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libgdk-pixbuf-2.0-0:2.42.10\\+dfsg-3ubuntu3.3:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libgdk-pixbuf-2.0-0:2.42.10\\+dfsg-3ubuntu3.4:*:*:*:*:*:*:*",
       "description": "GDK Pixbuf library",
       "licenses": [
         {
@@ -9363,7 +9363,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libgdk-pixbuf-2.0-0@2.42.10+dfsg-3ubuntu3.3?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libgdk-pixbuf-2.0-0@2.42.10+dfsg-3ubuntu3.4?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -9375,7 +9375,7 @@
       "type": "library",
       "bom-ref": "269-libgdk-pixbuf2.0-common",
       "name": "libgdk-pixbuf2.0-common",
-      "version": "2.42.10+dfsg-3ubuntu3.3",
+      "version": "2.42.10+dfsg-3ubuntu3.4",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -9384,7 +9384,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libgdk-pixbuf2.0-common:2.42.10\\+dfsg-3ubuntu3.3:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libgdk-pixbuf2.0-common:2.42.10\\+dfsg-3ubuntu3.4:*:*:*:*:*:*:*",
       "description": "GDK Pixbuf library - data files",
       "licenses": [
         {
@@ -9400,7 +9400,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libgdk-pixbuf2.0-common@2.42.10+dfsg-3ubuntu3.3?arch=all&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libgdk-pixbuf2.0-common@2.42.10+dfsg-3ubuntu3.4?arch=all&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -9412,7 +9412,7 @@
       "type": "library",
       "bom-ref": "270-libpango-1.0-0",
       "name": "libpango-1.0-0",
-      "version": "1.52.1+ds-1build1",
+      "version": "1.52.1+ds-1ubuntu0.24.04.1",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -9421,7 +9421,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libpango-1.0-0:1.52.1\\+ds-1build1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libpango-1.0-0:1.52.1\\+ds-1ubuntu0.24.04.1:*:*:*:*:*:*:*",
       "description": "Layout and rendering of internationalized text",
       "licenses": [
         {
@@ -9437,7 +9437,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libpango-1.0-0@1.52.1+ds-1build1?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libpango-1.0-0@1.52.1+ds-1ubuntu0.24.04.1?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -9613,7 +9613,7 @@
       "type": "library",
       "bom-ref": "275-libpangocairo-1.0-0",
       "name": "libpangocairo-1.0-0",
-      "version": "1.52.1+ds-1build1",
+      "version": "1.52.1+ds-1ubuntu0.24.04.1",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -9622,7 +9622,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libpangocairo-1.0-0:1.52.1\\+ds-1build1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libpangocairo-1.0-0:1.52.1\\+ds-1ubuntu0.24.04.1:*:*:*:*:*:*:*",
       "description": "Layout and rendering of internationalized text",
       "licenses": [
         {
@@ -9638,7 +9638,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libpangocairo-1.0-0@1.52.1+ds-1build1?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libpangocairo-1.0-0@1.52.1+ds-1ubuntu0.24.04.1?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -9650,7 +9650,7 @@
       "type": "library",
       "bom-ref": "276-libpangoft2-1.0-0",
       "name": "libpangoft2-1.0-0",
-      "version": "1.52.1+ds-1build1",
+      "version": "1.52.1+ds-1ubuntu0.24.04.1",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -9659,7 +9659,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libpangoft2-1.0-0:1.52.1\\+ds-1build1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libpangoft2-1.0-0:1.52.1\\+ds-1ubuntu0.24.04.1:*:*:*:*:*:*:*",
       "description": "Layout and rendering of internationalized text",
       "licenses": [
         {
@@ -9675,7 +9675,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libpangoft2-1.0-0@1.52.1+ds-1build1?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libpangoft2-1.0-0@1.52.1+ds-1ubuntu0.24.04.1?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -11155,7 +11155,7 @@
       "type": "library",
       "bom-ref": "315-libgphoto2-6t64",
       "name": "libgphoto2-6t64",
-      "version": "2.5.31-2.1ubuntu1.2",
+      "version": "2.5.31-2.1ubuntu1.3",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -11164,7 +11164,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libgphoto2-6t64:2.5.31-2.1ubuntu1.2:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libgphoto2-6t64:2.5.31-2.1ubuntu1.3:*:*:*:*:*:*:*",
       "description": "gphoto2 digital camera library",
       "licenses": [
         {
@@ -11184,7 +11184,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libgphoto2-6t64@2.5.31-2.1ubuntu1.2?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libgphoto2-6t64@2.5.31-2.1ubuntu1.3?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -11237,7 +11237,7 @@
       "type": "library",
       "bom-ref": "317-libgd3",
       "name": "libgd3",
-      "version": "2.3.3-9ubuntu5",
+      "version": "2.3.3-9ubuntu5.1",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -11246,7 +11246,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libgd3:2.3.3-9ubuntu5:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libgd3:2.3.3-9ubuntu5.1:*:*:*:*:*:*:*",
       "description": "GD Graphics Library",
       "licenses": [
         {
@@ -11266,7 +11266,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libgd3@2.3.3-9ubuntu5?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libgd3@2.3.3-9ubuntu5.1?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -11302,7 +11302,7 @@
       "type": "library",
       "bom-ref": "319-libgphoto2-port12t64",
       "name": "libgphoto2-port12t64",
-      "version": "2.5.31-2.1ubuntu1.2",
+      "version": "2.5.31-2.1ubuntu1.3",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -11311,7 +11311,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libgphoto2-port12t64:2.5.31-2.1ubuntu1.2:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libgphoto2-port12t64:2.5.31-2.1ubuntu1.3:*:*:*:*:*:*:*",
       "description": "gphoto2 digital camera port library",
       "licenses": [
         {
@@ -11331,7 +11331,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libgphoto2-port12t64@2.5.31-2.1ubuntu1.2?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libgphoto2-port12t64@2.5.31-2.1ubuntu1.3?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -11343,7 +11343,7 @@
       "type": "library",
       "bom-ref": "320-libgstreamer-plugins-base1.0-0",
       "name": "libgstreamer-plugins-base1.0-0",
-      "version": "1.24.2-1ubuntu0.8",
+      "version": "1.24.2-1ubuntu0.9",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -11352,7 +11352,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libgstreamer-plugins-base1.0-0:1.24.2-1ubuntu0.8:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libgstreamer-plugins-base1.0-0:1.24.2-1ubuntu0.9:*:*:*:*:*:*:*",
       "description": "GStreamer libraries from the \"base\" set",
       "licenses": [
         {
@@ -11372,7 +11372,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libgstreamer-plugins-base1.0-0@1.24.2-1ubuntu0.8?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libgstreamer-plugins-base1.0-0@1.24.2-1ubuntu0.9?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -11384,7 +11384,7 @@
       "type": "library",
       "bom-ref": "321-libgstreamer1.0-0",
       "name": "libgstreamer1.0-0",
-      "version": "1.24.2-1ubuntu0.2",
+      "version": "1.24.2-1ubuntu0.3",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -11393,7 +11393,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libgstreamer1.0-0:1.24.2-1ubuntu0.2:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libgstreamer1.0-0:1.24.2-1ubuntu0.3:*:*:*:*:*:*:*",
       "description": "Core GStreamer libraries and elements",
       "licenses": [
         {
@@ -11413,7 +11413,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libgstreamer1.0-0@1.24.2-1ubuntu0.2?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libgstreamer1.0-0@1.24.2-1ubuntu0.3?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -12482,7 +12482,7 @@
       "type": "library",
       "bom-ref": "351-libatomic1",
       "name": "libatomic1",
-      "version": "14.2.0-4ubuntu2~24.04.1",
+      "version": "14.2.0-4ubuntu2~24.04.2",
       "supplier": {
         "name": "Ubuntu Core developers",
         "contact": [
@@ -12491,7 +12491,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_core_developers:libatomic1:14.2.0-4ubuntu2\\~24.04.1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_core_developers:libatomic1:14.2.0-4ubuntu2\\~24.04.2:*:*:*:*:*:*:*",
       "description": "support library providing __atomic built-in functions",
       "externalReferences": [
         {
@@ -12500,7 +12500,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libatomic1@14.2.0-4ubuntu2~24.04.1?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/libatomic1@14.2.0-4ubuntu2~24.04.2?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
@@ -12893,7 +12893,7 @@
       "type": "library",
       "bom-ref": "366-cpp-13",
       "name": "cpp-13",
-      "version": "13.3.0-6ubuntu2~24.04.1",
+      "version": "13.3.0-6ubuntu2~24.04.2",
       "supplier": {
         "name": "Ubuntu Core developers",
         "contact": [
@@ -12902,7 +12902,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_core_developers:cpp-13:13.3.0-6ubuntu2\\~24.04.1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_core_developers:cpp-13:13.3.0-6ubuntu2\\~24.04.2:*:*:*:*:*:*:*",
       "description": "GNU C preprocessor",
       "externalReferences": [
         {
@@ -12911,13 +12911,13 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/cpp-13@13.3.0-6ubuntu2~24.04.1?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/cpp-13@13.3.0-6ubuntu2~24.04.2?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
       "bom-ref": "367-gcc-13-base",
       "name": "gcc-13-base",
-      "version": "13.3.0-6ubuntu2~24.04.1",
+      "version": "13.3.0-6ubuntu2~24.04.2",
       "supplier": {
         "name": "Ubuntu Core developers",
         "contact": [
@@ -12926,7 +12926,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_core_developers:gcc-13-base:13.3.0-6ubuntu2\\~24.04.1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_core_developers:gcc-13-base:13.3.0-6ubuntu2\\~24.04.2:*:*:*:*:*:*:*",
       "description": "GCC, the GNU Compiler Collection (base package)",
       "externalReferences": [
         {
@@ -12935,13 +12935,13 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/gcc-13-base@13.3.0-6ubuntu2~24.04.1?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/gcc-13-base@13.3.0-6ubuntu2~24.04.2?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
       "bom-ref": "368-cpp-13-aarch64-linux-gnu",
       "name": "cpp-13-aarch64-linux-gnu",
-      "version": "13.3.0-6ubuntu2~24.04.1",
+      "version": "13.3.0-6ubuntu2~24.04.2",
       "supplier": {
         "name": "Ubuntu Core developers",
         "contact": [
@@ -12950,7 +12950,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_core_developers:cpp-13-aarch64-linux-gnu:13.3.0-6ubuntu2\\~24.04.1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_core_developers:cpp-13-aarch64-linux-gnu:13.3.0-6ubuntu2\\~24.04.2:*:*:*:*:*:*:*",
       "description": "GNU C preprocessor for aarch64-linux-gnu",
       "externalReferences": [
         {
@@ -12959,7 +12959,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/cpp-13-aarch64-linux-gnu@13.3.0-6ubuntu2~24.04.1?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/cpp-13-aarch64-linux-gnu@13.3.0-6ubuntu2~24.04.2?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
@@ -13072,7 +13072,7 @@
       "type": "library",
       "bom-ref": "373-gcc-13",
       "name": "gcc-13",
-      "version": "13.3.0-6ubuntu2~24.04.1",
+      "version": "13.3.0-6ubuntu2~24.04.2",
       "supplier": {
         "name": "Ubuntu Core developers",
         "contact": [
@@ -13081,7 +13081,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_core_developers:gcc-13:13.3.0-6ubuntu2\\~24.04.1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_core_developers:gcc-13:13.3.0-6ubuntu2\\~24.04.2:*:*:*:*:*:*:*",
       "description": "GNU C compiler",
       "externalReferences": [
         {
@@ -13090,13 +13090,13 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/gcc-13@13.3.0-6ubuntu2~24.04.1?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/gcc-13@13.3.0-6ubuntu2~24.04.2?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
       "bom-ref": "374-gcc-13-aarch64-linux-gnu",
       "name": "gcc-13-aarch64-linux-gnu",
-      "version": "13.3.0-6ubuntu2~24.04.1",
+      "version": "13.3.0-6ubuntu2~24.04.2",
       "supplier": {
         "name": "Ubuntu Core developers",
         "contact": [
@@ -13105,7 +13105,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_core_developers:gcc-13-aarch64-linux-gnu:13.3.0-6ubuntu2\\~24.04.1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_core_developers:gcc-13-aarch64-linux-gnu:13.3.0-6ubuntu2\\~24.04.2:*:*:*:*:*:*:*",
       "description": "GNU C compiler for the aarch64-linux-gnu architecture",
       "externalReferences": [
         {
@@ -13114,13 +13114,13 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/gcc-13-aarch64-linux-gnu@13.3.0-6ubuntu2~24.04.1?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/gcc-13-aarch64-linux-gnu@13.3.0-6ubuntu2~24.04.2?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
       "bom-ref": "375-libcc1-0",
       "name": "libcc1-0",
-      "version": "14.2.0-4ubuntu2~24.04.1",
+      "version": "14.2.0-4ubuntu2~24.04.2",
       "supplier": {
         "name": "Ubuntu Core developers",
         "contact": [
@@ -13129,7 +13129,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_core_developers:libcc1-0:14.2.0-4ubuntu2\\~24.04.1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_core_developers:libcc1-0:14.2.0-4ubuntu2\\~24.04.2:*:*:*:*:*:*:*",
       "description": "GCC cc1 plugin for GDB",
       "externalReferences": [
         {
@@ -13138,13 +13138,13 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libcc1-0@14.2.0-4ubuntu2~24.04.1?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/libcc1-0@14.2.0-4ubuntu2~24.04.2?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
       "bom-ref": "376-binutils-aarch64-linux-gnu",
       "name": "binutils-aarch64-linux-gnu",
-      "version": "2.42-4ubuntu2.11",
+      "version": "2.42-4ubuntu2.12",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -13153,7 +13153,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:binutils-aarch64-linux-gnu:2.42-4ubuntu2.11:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:binutils-aarch64-linux-gnu:2.42-4ubuntu2.12:*:*:*:*:*:*:*",
       "description": "GNU binary utilities, for aarch64-linux-gnu target",
       "externalReferences": [
         {
@@ -13162,13 +13162,13 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/binutils-aarch64-linux-gnu@2.42-4ubuntu2.11?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/binutils-aarch64-linux-gnu@2.42-4ubuntu2.12?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
       "bom-ref": "377-binutils-common",
       "name": "binutils-common",
-      "version": "2.42-4ubuntu2.11",
+      "version": "2.42-4ubuntu2.12",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -13177,7 +13177,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:binutils-common:2.42-4ubuntu2.11:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:binutils-common:2.42-4ubuntu2.12:*:*:*:*:*:*:*",
       "description": "Common files for the GNU assembler, linker and binary utilities",
       "externalReferences": [
         {
@@ -13186,13 +13186,13 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/binutils-common@2.42-4ubuntu2.11?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/binutils-common@2.42-4ubuntu2.12?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
       "bom-ref": "378-libbinutils",
       "name": "libbinutils",
-      "version": "2.42-4ubuntu2.11",
+      "version": "2.42-4ubuntu2.12",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -13201,7 +13201,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libbinutils:2.42-4ubuntu2.11:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libbinutils:2.42-4ubuntu2.12:*:*:*:*:*:*:*",
       "description": "GNU binary utilities (private shared library)",
       "externalReferences": [
         {
@@ -13210,13 +13210,13 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libbinutils@2.42-4ubuntu2.11?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/libbinutils@2.42-4ubuntu2.12?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
       "bom-ref": "379-libsframe1",
       "name": "libsframe1",
-      "version": "2.42-4ubuntu2.11",
+      "version": "2.42-4ubuntu2.12",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -13225,7 +13225,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libsframe1:2.42-4ubuntu2.11:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libsframe1:2.42-4ubuntu2.12:*:*:*:*:*:*:*",
       "description": "Library to handle the SFrame format (runtime library)",
       "externalReferences": [
         {
@@ -13234,13 +13234,13 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libsframe1@2.42-4ubuntu2.11?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/libsframe1@2.42-4ubuntu2.12?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
       "bom-ref": "380-libctf-nobfd0",
       "name": "libctf-nobfd0",
-      "version": "2.42-4ubuntu2.11",
+      "version": "2.42-4ubuntu2.12",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -13249,7 +13249,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libctf-nobfd0:2.42-4ubuntu2.11:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libctf-nobfd0:2.42-4ubuntu2.12:*:*:*:*:*:*:*",
       "description": "Compact C Type Format library (runtime, no BFD dependency)",
       "externalReferences": [
         {
@@ -13258,13 +13258,13 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libctf-nobfd0@2.42-4ubuntu2.11?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/libctf-nobfd0@2.42-4ubuntu2.12?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
       "bom-ref": "381-libctf0",
       "name": "libctf0",
-      "version": "2.42-4ubuntu2.11",
+      "version": "2.42-4ubuntu2.12",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -13273,7 +13273,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libctf0:2.42-4ubuntu2.11:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libctf0:2.42-4ubuntu2.12:*:*:*:*:*:*:*",
       "description": "Compact C Type Format library (runtime, BFD dependency)",
       "externalReferences": [
         {
@@ -13282,13 +13282,13 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libctf0@2.42-4ubuntu2.11?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/libctf0@2.42-4ubuntu2.12?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
       "bom-ref": "382-libgprofng0",
       "name": "libgprofng0",
-      "version": "2.42-4ubuntu2.11",
+      "version": "2.42-4ubuntu2.12",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -13297,7 +13297,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libgprofng0:2.42-4ubuntu2.11:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libgprofng0:2.42-4ubuntu2.12:*:*:*:*:*:*:*",
       "description": "GNU Next Generation profiler (runtime library)",
       "externalReferences": [
         {
@@ -13306,7 +13306,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libgprofng0@2.42-4ubuntu2.11?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/libgprofng0@2.42-4ubuntu2.12?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
@@ -13353,7 +13353,7 @@
       "type": "library",
       "bom-ref": "384-libgcc-13-dev",
       "name": "libgcc-13-dev",
-      "version": "13.3.0-6ubuntu2~24.04.1",
+      "version": "13.3.0-6ubuntu2~24.04.2",
       "supplier": {
         "name": "Ubuntu Core developers",
         "contact": [
@@ -13362,7 +13362,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_core_developers:libgcc-13-dev:13.3.0-6ubuntu2\\~24.04.1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_core_developers:libgcc-13-dev:13.3.0-6ubuntu2\\~24.04.2:*:*:*:*:*:*:*",
       "description": "GCC support library (development files)",
       "externalReferences": [
         {
@@ -13371,13 +13371,13 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libgcc-13-dev@13.3.0-6ubuntu2~24.04.1?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/libgcc-13-dev@13.3.0-6ubuntu2~24.04.2?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
       "bom-ref": "385-libitm1",
       "name": "libitm1",
-      "version": "14.2.0-4ubuntu2~24.04.1",
+      "version": "14.2.0-4ubuntu2~24.04.2",
       "supplier": {
         "name": "Ubuntu Core developers",
         "contact": [
@@ -13386,7 +13386,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_core_developers:libitm1:14.2.0-4ubuntu2\\~24.04.1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_core_developers:libitm1:14.2.0-4ubuntu2\\~24.04.2:*:*:*:*:*:*:*",
       "description": "GNU Transactional Memory Library",
       "externalReferences": [
         {
@@ -13395,13 +13395,13 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libitm1@14.2.0-4ubuntu2~24.04.1?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/libitm1@14.2.0-4ubuntu2~24.04.2?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
       "bom-ref": "386-libasan8",
       "name": "libasan8",
-      "version": "14.2.0-4ubuntu2~24.04.1",
+      "version": "14.2.0-4ubuntu2~24.04.2",
       "supplier": {
         "name": "Ubuntu Core developers",
         "contact": [
@@ -13410,7 +13410,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_core_developers:libasan8:14.2.0-4ubuntu2\\~24.04.1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_core_developers:libasan8:14.2.0-4ubuntu2\\~24.04.2:*:*:*:*:*:*:*",
       "description": "AddressSanitizer -- a fast memory error detector",
       "externalReferences": [
         {
@@ -13419,13 +13419,13 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libasan8@14.2.0-4ubuntu2~24.04.1?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/libasan8@14.2.0-4ubuntu2~24.04.2?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
       "bom-ref": "387-liblsan0",
       "name": "liblsan0",
-      "version": "14.2.0-4ubuntu2~24.04.1",
+      "version": "14.2.0-4ubuntu2~24.04.2",
       "supplier": {
         "name": "Ubuntu Core developers",
         "contact": [
@@ -13434,7 +13434,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_core_developers:liblsan0:14.2.0-4ubuntu2\\~24.04.1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_core_developers:liblsan0:14.2.0-4ubuntu2\\~24.04.2:*:*:*:*:*:*:*",
       "description": "LeakSanitizer -- a memory leak detector (runtime)",
       "externalReferences": [
         {
@@ -13443,13 +13443,13 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/liblsan0@14.2.0-4ubuntu2~24.04.1?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/liblsan0@14.2.0-4ubuntu2~24.04.2?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
       "bom-ref": "388-libtsan2",
       "name": "libtsan2",
-      "version": "14.2.0-4ubuntu2~24.04.1",
+      "version": "14.2.0-4ubuntu2~24.04.2",
       "supplier": {
         "name": "Ubuntu Core developers",
         "contact": [
@@ -13458,7 +13458,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_core_developers:libtsan2:14.2.0-4ubuntu2\\~24.04.1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_core_developers:libtsan2:14.2.0-4ubuntu2\\~24.04.2:*:*:*:*:*:*:*",
       "description": "ThreadSanitizer -- a Valgrind-based detector of data races (runtime)",
       "externalReferences": [
         {
@@ -13467,13 +13467,13 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libtsan2@14.2.0-4ubuntu2~24.04.1?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/libtsan2@14.2.0-4ubuntu2~24.04.2?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
       "bom-ref": "389-libubsan1",
       "name": "libubsan1",
-      "version": "14.2.0-4ubuntu2~24.04.1",
+      "version": "14.2.0-4ubuntu2~24.04.2",
       "supplier": {
         "name": "Ubuntu Core developers",
         "contact": [
@@ -13482,7 +13482,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_core_developers:libubsan1:14.2.0-4ubuntu2\\~24.04.1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_core_developers:libubsan1:14.2.0-4ubuntu2\\~24.04.2:*:*:*:*:*:*:*",
       "description": "UBSan -- undefined behaviour sanitizer (runtime)",
       "externalReferences": [
         {
@@ -13491,13 +13491,13 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libubsan1@14.2.0-4ubuntu2~24.04.1?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/libubsan1@14.2.0-4ubuntu2~24.04.2?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
       "bom-ref": "390-libhwasan0",
       "name": "libhwasan0",
-      "version": "14.2.0-4ubuntu2~24.04.1",
+      "version": "14.2.0-4ubuntu2~24.04.2",
       "supplier": {
         "name": "Ubuntu Core developers",
         "contact": [
@@ -13506,7 +13506,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_core_developers:libhwasan0:14.2.0-4ubuntu2\\~24.04.1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_core_developers:libhwasan0:14.2.0-4ubuntu2\\~24.04.2:*:*:*:*:*:*:*",
       "description": "AddressSanitizer -- a fast memory error detector",
       "externalReferences": [
         {
@@ -13515,13 +13515,13 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libhwasan0@14.2.0-4ubuntu2~24.04.1?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/libhwasan0@14.2.0-4ubuntu2~24.04.2?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
       "bom-ref": "391-binutils",
       "name": "binutils",
-      "version": "2.42-4ubuntu2.11",
+      "version": "2.42-4ubuntu2.12",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -13530,7 +13530,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:binutils:2.42-4ubuntu2.11:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:binutils:2.42-4ubuntu2.12:*:*:*:*:*:*:*",
       "description": "GNU assembler, linker and binary utilities",
       "externalReferences": [
         {
@@ -13539,7 +13539,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/binutils@2.42-4ubuntu2.11?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/binutils@2.42-4ubuntu2.12?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
@@ -13712,7 +13712,7 @@
       "type": "library",
       "bom-ref": "397-dpkg-dev",
       "name": "dpkg-dev",
-      "version": "1.22.6ubuntu6.6",
+      "version": "1.22.6ubuntu6.7",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -13721,7 +13721,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:dpkg-dev:1.22.6ubuntu6.6:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:dpkg-dev:1.22.6ubuntu6.7:*:*:*:*:*:*:*",
       "description": "Debian package development tools",
       "licenses": [
         {
@@ -13741,7 +13741,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/dpkg-dev@1.22.6ubuntu6.6?arch=all&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/dpkg-dev@1.22.6ubuntu6.7?arch=all&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -13753,7 +13753,7 @@
       "type": "library",
       "bom-ref": "398-perl",
       "name": "perl",
-      "version": "5.38.2-3.2ubuntu0.7",
+      "version": "5.38.2-3.2ubuntu0.9",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -13762,7 +13762,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:perl:5.38.2-3.2ubuntu0.7:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:perl:5.38.2-3.2ubuntu0.9:*:*:*:*:*:*:*",
       "description": "Larry Wall's Practical Extraction and Report Language",
       "licenses": [
         {
@@ -13778,7 +13778,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/perl@5.38.2-3.2ubuntu0.7?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/perl@5.38.2-3.2ubuntu0.9?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -13790,7 +13790,7 @@
       "type": "library",
       "bom-ref": "399-perl-base",
       "name": "perl-base",
-      "version": "5.38.2-3.2ubuntu0.7",
+      "version": "5.38.2-3.2ubuntu0.9",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -13799,7 +13799,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:perl-base:5.38.2-3.2ubuntu0.7:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:perl-base:5.38.2-3.2ubuntu0.9:*:*:*:*:*:*:*",
       "description": "minimal Perl system",
       "licenses": [
         {
@@ -13815,7 +13815,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/perl-base@5.38.2-3.2ubuntu0.7?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/perl-base@5.38.2-3.2ubuntu0.9?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -13827,7 +13827,7 @@
       "type": "library",
       "bom-ref": "400-perl-modules-5.38",
       "name": "perl-modules-5.38",
-      "version": "5.38.2-3.2ubuntu0.7",
+      "version": "5.38.2-3.2ubuntu0.9",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -13836,7 +13836,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:perl-modules-5.38:5.38.2-3.2ubuntu0.7:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:perl-modules-5.38:5.38.2-3.2ubuntu0.9:*:*:*:*:*:*:*",
       "description": "Core Perl modules",
       "licenses": [
         {
@@ -13852,7 +13852,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/perl-modules-5.38@5.38.2-3.2ubuntu0.7?arch=all&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/perl-modules-5.38@5.38.2-3.2ubuntu0.9?arch=all&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -13864,7 +13864,7 @@
       "type": "library",
       "bom-ref": "401-libperl5.38t64",
       "name": "libperl5.38t64",
-      "version": "5.38.2-3.2ubuntu0.7",
+      "version": "5.38.2-3.2ubuntu0.9",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -13873,7 +13873,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libperl5.38t64:5.38.2-3.2ubuntu0.7:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libperl5.38t64:5.38.2-3.2ubuntu0.9:*:*:*:*:*:*:*",
       "description": "shared Perl library",
       "licenses": [
         {
@@ -13889,7 +13889,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libperl5.38t64@5.38.2-3.2ubuntu0.7?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libperl5.38t64@5.38.2-3.2ubuntu0.9?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -13983,7 +13983,7 @@
       "type": "library",
       "bom-ref": "404-libdpkg-perl",
       "name": "libdpkg-perl",
-      "version": "1.22.6ubuntu6.6",
+      "version": "1.22.6ubuntu6.7",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -13992,7 +13992,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:libdpkg-perl:1.22.6ubuntu6.6:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:libdpkg-perl:1.22.6ubuntu6.7:*:*:*:*:*:*:*",
       "description": "Dpkg perl modules",
       "licenses": [
         {
@@ -14012,7 +14012,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/libdpkg-perl@1.22.6ubuntu6.6?arch=all&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libdpkg-perl@1.22.6ubuntu6.7?arch=all&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -14024,7 +14024,7 @@
       "type": "library",
       "bom-ref": "405-dpkg",
       "name": "dpkg",
-      "version": "1.22.6ubuntu6.6",
+      "version": "1.22.6ubuntu6.7",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -14033,7 +14033,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:dpkg:1.22.6ubuntu6.6:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:dpkg:1.22.6ubuntu6.7:*:*:*:*:*:*:*",
       "description": "Debian package management system",
       "licenses": [
         {
@@ -14053,7 +14053,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/dpkg@1.22.6ubuntu6.6?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/dpkg@1.22.6ubuntu6.7?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -14065,7 +14065,7 @@
       "type": "library",
       "bom-ref": "406-tar",
       "name": "tar",
-      "version": "1.35+dfsg-3ubuntu0.4",
+      "version": "1.35+dfsg-3ubuntu0.5",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -14074,7 +14074,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:tar:1.35\\+dfsg-3ubuntu0.4:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:tar:1.35\\+dfsg-3ubuntu0.5:*:*:*:*:*:*:*",
       "description": "GNU version of the tar archiving utility",
       "licenses": [
         {
@@ -14094,7 +14094,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/tar@1.35+dfsg-3ubuntu0.4?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/tar@1.35+dfsg-3ubuntu0.5?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
@@ -14168,7 +14168,7 @@
       "type": "library",
       "bom-ref": "409-patch",
       "name": "patch",
-      "version": "2.7.6-7ubuntu0.24.04.1",
+      "version": "2.7.6-7ubuntu0.24.04.2",
       "supplier": {
         "name": "Ubuntu Developers",
         "contact": [
@@ -14177,7 +14177,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_developers:patch:2.7.6-7ubuntu0.24.04.1:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_developers:patch:2.7.6-7ubuntu0.24.04.2:*:*:*:*:*:*:*",
       "description": "Apply a diff file to an original",
       "copyright": "Copyright: Copyright (C) 1984, 1985, 1986, 1987, 1988 Larry Wall",
       "externalReferences": [
@@ -14187,7 +14187,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/ubuntu/patch@2.7.6-7ubuntu0.24.04.1?arch=arm64&distro=ubuntu-24.04/"
+      "purl": "pkg:deb/ubuntu/patch@2.7.6-7ubuntu0.24.04.2?arch=arm64&distro=ubuntu-24.04/"
     },
     {
       "type": "library",
@@ -14227,7 +14227,7 @@
       "type": "library",
       "bom-ref": "411-libpython3.12t64",
       "name": "libpython3.12t64",
-      "version": "3.12.3-1ubuntu0.18",
+      "version": "3.12.3-1ubuntu0.19",
       "supplier": {
         "name": "Ubuntu Core Developers",
         "contact": [
@@ -14236,10 +14236,10 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:ubuntu_core_developers:libpython3.12t64:3.12.3-1ubuntu0.18:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:ubuntu_core_developers:libpython3.12t64:3.12.3-1ubuntu0.19:*:*:*:*:*:*:*",
       "description": "Shared Python runtime library (version 3.12)",
       "copyright": "Copyright: Upstream Author: Guido van Rossum <guido@cwi.nl> and others.",
-      "purl": "pkg:deb/ubuntu/libpython3.12t64@3.12.3-1ubuntu0.18?arch=arm64&distro=ubuntu-24.04/",
+      "purl": "pkg:deb/ubuntu/libpython3.12t64@3.12.3-1ubuntu0.19?arch=arm64&distro=ubuntu-24.04/",
       "properties": [
         {
           "name": "License Comments",
