@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:0dba49a3-65f8-4989-a66f-b4431109cb9b",
+  "serialNumber": "urn:uuid:421a24de-fd68-46d8-9b02-44db5bb7ac7f",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-09-03T14:09:29Z",
+    "timestamp": "2026-12-21T10:50:32Z",
     "lifecycles": [
       {
         "phase": "operations"
@@ -52,7 +52,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/debian/viewit-halcon22@1.8.0.0-debian10?arch=arm64&distro=debian-10.0/"
+      "purl": "pkg:deb/imago/viewit-halcon22@1.8.0.0-debian10?arch=arm64&distro=debian-10.0/"
     },
     {
       "type": "library",
@@ -11199,7 +11199,7 @@
       "type": "library",
       "bom-ref": "346-imago-sdk",
       "name": "imago-sdk",
-      "version": "1.7.15.0",
+      "version": "1.7.16.0",
       "supplier": {
         "name": "IMAGO Technologies GmbH",
         "contact": [
@@ -11208,7 +11208,7 @@
           }
         ]
       },
-      "cpe": "cpe:2.3:a:imago_technologies_gmbh:imago-sdk:1.7.15.0:*:*:*:*:*:*:*",
+      "cpe": "cpe:2.3:a:imago_technologies_gmbh:imago-sdk:1.7.16.0:*:*:*:*:*:*:*",
       "description": "Linux SDK for the IMAGO VisionBox, VisionCam and VisionSensor",
       "licenses": [
         {
@@ -11227,7 +11227,7 @@
           "comment": "Home page for project"
         }
       ],
-      "purl": "pkg:deb/debian/imago-sdk@1.7.15.0?arch=arm64&distro=debian-10.0/",
+      "purl": "pkg:deb/debian/imago-sdk@1.7.16.0?arch=arm64&distro=debian-10.0/",
       "properties": [
         {
           "name": "License Comments",
